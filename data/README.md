@@ -30,7 +30,8 @@ Local master copy: `D:\GSID\Research\03_Data\` (and Google Drive `E01_maps`).
 | `00_Reports/2019 HIES - charts.xlsx`, `2019 HIES - district income gap.xlsx` | <0.3 MB | DCS, HIES 2019 | Yes | Context (Case 1) |
 | `00_Reports/2019 HIES.pdf` | 57 MB | DCS, HIES 2019 report | No (public report) | Context |
 | `E01_Data_Plan_Summary.xlsx` | 28 KB | Own data plan | Yes (in `docs/`) | Planning |
-| Sri Lanka OSM extract | - | Geofabrik | No (size) | GIS maps |
+| Sri Lanka OSM extract `sri-lanka-latest-free.shp.zip` | 365 MB | Geofabrik | No (size); Drive `E01_maps/data` | GIS maps |
+| GADM 4.1 `gadm41_LKA_0/2.json` | 0.1-0.7 MB | GADM 4.1 (used by the exploratory notebooks) | Yes, in `archive/exploratory/data/` | Old maps, DS divisions |
 | Chiovelli zonal sums, 33 DS divisions | - | Built in 01a (on Google Drive) | Yes, once copied to `data/processed/` | 02, 07 |
 | RDA data (fieldwork) | - | Road Development Authority | No (restricted) | H4 |
 | Survey Department spatial data | - | Survey Department of Sri Lanka (pending) | No (restricted) | H4 |
