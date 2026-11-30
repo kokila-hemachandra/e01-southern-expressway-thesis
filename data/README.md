@@ -1,10 +1,39 @@
 # Data notes
-Raw data is NOT stored in this repo. Record every file here.
 
-| File | Source | Access date | Drive / local location | Used in |
+Policy (2026-11-30): everything small enough is committed. Large raw files and restricted
+official data stay off GitHub and are recorded here, so the analysis stays reproducible.
+Local master copy: `D:\GSID\Research\03_Data\` (and Google Drive `E01_maps`).
+
+## Folder rules
+
+| Folder | On GitHub? | What goes here |
+|---|---|---|
+| `data/raw/` | Yes | Small original files (CSV, XLSX) |
+| `data/raw/large/` | No (git-ignored) | Rasters and zips; total ~2.7 GB, GitHub refuses files >100 MB |
+| `data/restricted/` | No (git-ignored) | RAP records, Survey Department and RDA household/site data |
+| `data/interim/` | No (git-ignored) | Temporary files from cleaning steps |
+| `data/processed/` | Yes | Analysis-ready panels (CSV), e.g. DS-division zonal sums |
+
+## File register
+
+| File (local path under `03_Data/`) | Size | Source | On GitHub? | Used in |
 |---|---|---|---|---|
-| bloomtopcode_fix.zip (Chiovelli et al. NTL) | Zenodo doi.org/10.5281/zenodo.20557570 (CC BY 4.0); Economic Journal 2026, ueaf134 | 2026-11-09 | Drive: E01_maps | 01a |
-| DS division boundaries (GADM 4.1 NAME_2) | GADM 4.1 | | Drive: E01_maps | 02 |
-| (add rows as files arrive) | | | | |
+| `01_raw/Chiovelli NTL/bloomtopcode_fix.zip` + extracted `DMSP1992-2025_bltcfix.tif` | 834 MB zip; 28-48 MB per tif | Chiovelli et al., *Economic Journal* 2026, ueaf134; Zenodo doi.org/10.5281/zenodo.20557570 (CC BY 4.0); downloaded 2026-11-09 | No (size) | 01a (main series) |
+| `01_raw/Chen_NTL/2000-2002_Version2.zip` | 89-145 MB each | Chen et al. (2021) | No (size) | 01b (robustness) |
+| EOG VNL annual (VIIRS) | - | Google Earth Engine `ANNUAL_V21` (2013-2021), `ANNUAL_V22` (2022-2023); pulled in code | Zonal sums only | 01d |
+| Li NTL series | - | (add source) | (add) | 01c (diagnostic only) |
+| `01_raw/SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | (confirm source: GADM 4.1 / HDX) | No (size) | 02, maps |
+| `01_raw/SL GADM/lka_admin_boundaries.xlsx` | 3.5 MB | same as above (attribute table) | Yes | 02 |
+| `01_raw/e01_interchanges.csv` | 3 KB | Own compilation (OSM ramps + RDA) | Yes | Treatment timing |
+| `00_Reports/E01_interchanges_phases.xlsx` | 276 KB | Own compilation: RDA records, Extraordinary Gazettes, news | Yes | Treatment timing |
+| `01_raw/lka_pd_2020_1km_ASCII_XYZ.zip` | 0.9 MB | (confirm: WorldPop population density 2020, 1 km) | Yes (small) | Exposure point (population-weighted) |
+| `00_Reports/2019 HIES - charts.xlsx`, `2019 HIES - district income gap.xlsx` | <0.3 MB | DCS, HIES 2019 | Yes | Context (Case 1) |
+| `00_Reports/2019 HIES.pdf` | 57 MB | DCS, HIES 2019 report | No (public report) | Context |
+| `E01_Data_Plan_Summary.xlsx` | 28 KB | Own data plan | Yes (in `docs/`) | Planning |
+| Sri Lanka OSM extract | - | Geofabrik | No (size) | GIS maps |
+| Chiovelli zonal sums, 33 DS divisions | - | Built in 01a (on Google Drive) | Yes, once copied to `data/processed/` | 02, 07 |
+| RDA data (fieldwork) | - | Road Development Authority | No (restricted) | H4 |
+| Survey Department spatial data | - | Survey Department of Sri Lanka (pending) | No (restricted) | H4 |
+| RAP documents / baseline | - | ADB / RDA | No (restricted) | H4 |
 
-Cite the Economic Journal version, not the working paper.
+Cite the *Economic Journal* version of Chiovelli et al., not the working paper.

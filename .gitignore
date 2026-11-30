@@ -1,1 +1,47 @@
+# =====================================================================
+# E01 thesis repo - data policy (updated 2026-11-30)
+# Rule: commit all data, analysis, processed results and figures,
+# EXCEPT (1) files too large for GitHub (>100 MB) and
+#        (2) restricted official data (RAP, Survey Dept, RDA household data).
+# Both are documented in data/README.md instead.
+# =====================================================================
 
+# --- (1) Large raw files: keep on Google Drive, record DOI + Drive path ---
+data/raw/large/*
+*.zip
+*.tif
+*.tiff
+*.nc
+*.h5
+
+# --- (2) Restricted data: NEVER commit, even in a private repo ---
+data/restricted/*
+
+# --- Literature PDFs (copyrighted): commit .bib and notes only ---
+literature/**/*.pdf
+
+# --- Temporary / interim files ---
+data/interim/*
+
+# --- System and editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --- Credentials: never commit ---
+*.env
+*token*
+*secret*
+*credentials*
+
+# --- Keep README files inside ignored folders ---
+!data/raw/large/README.md
+!data/restricted/README.md
+!data/interim/README.md
+
+# --- Small zip exception (0.9 MB population grid) ---
+!data/raw/lka_pd_2020_1km_ASCII_XYZ.zip
