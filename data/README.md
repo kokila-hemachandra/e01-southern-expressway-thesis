@@ -22,7 +22,7 @@ Local master copy: `D:\GSID\Research\03_Data\` (and Google Drive `E01_maps`).
 | `01_raw/Chen_NTL/2000-2002_Version2.zip` | 89-145 MB each | Chen et al. (2021) | No (size) | 01b (robustness) |
 | EOG VNL annual (VIIRS) | - | Google Earth Engine `ANNUAL_V21` (2013-2021), `ANNUAL_V22` (2022-2023); pulled in code | Zonal sums only | 01d |
 | Li NTL series | - | (add source) | (add) | 01c (diagnostic only) |
-| `01_raw/SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | (confirm source: GADM 4.1 / HDX) | No (size) | 02, maps |
+| `01_raw/SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | HDX (Humanitarian Data Exchange), Sri Lanka admin boundaries | No (size) | 02, maps |
 | `01_raw/SL GADM/lka_admin_boundaries.xlsx` | 3.5 MB | same as above (attribute table) | Yes | 02 |
 | `01_raw/e01_interchanges.csv` | 3 KB | Own compilation (OSM ramps + RDA) | Yes | Treatment timing |
 | `00_Reports/E01_interchanges_phases.xlsx` | 276 KB | Own compilation: RDA records, Extraordinary Gazettes, news | Yes | Treatment timing |

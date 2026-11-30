@@ -1,0 +1,24 @@
+cluster,n_ramps,km_from_kottawa,lat,lon,osm_exit_name,Interchange,location_source,Chainage (km),Opened,Treatment wave,Status
+2.0,6.0,6.2,6.78413,79.98048,Horana Exit,Kahathuduwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",5.9,27 Nov 2011,2011,Open
+3.0,13.0,0.1,6.83965,79.98111,Colombo Exit,Kottawa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",0,27 Nov 2011 (temp.); permanent 6 Dec 2012,2011,Open
+1.0,6.0,14.1,6.71427,80.00043,Panadura Exit,Gelanigama,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",13.7,27 Nov 2011,2011,Open
+0.0,6.0,33.8,6.54161,80.04346,Kaluthara Exit,Dodangoda,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",34.8,27 Nov 2011,2011,Open
+9.0,4.0,44.5,6.45277,80.08896,Aluthgama Exit,Welipenna,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",46,27 Nov 2011,2011,Open
+8.0,4.0,65.3,6.27193,80.13945,Ambalangoda Exit,Kurundugahahetekma,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",67.6,27 Nov 2011,2011,Open
+7.0,4.0,76.8,6.17993,80.19407,Hikkaduwa Exit,Baddegama,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",79.8,27 Nov 2011,2011,Open
+6.0,4.0,90.9,6.06873,80.26429,Galle Exit,Pinnaduwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",95.3,27 Nov 2011,2011,Open
+5.0,6.0,98.6,6.03589,80.36493,Habaraduwa Exit,Imaduwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,15 Mar 2014,2014,Open
+4.0,5.0,103.4,6.02247,80.43307,Weligama Exit,Kokmaduwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,15 Mar 2014,2014,Open
+,,,5.99006,80.49985,,Godagama,"OSM, located by hand",124.8,15 Mar 2014,2014,Still on RDA map; current use TBV
+18.0,4.0,124.7,6.23347,80.9312,,Barawakumbuka,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",178.656,7 Nov 2019,2019,Open
+20.0,4.0,129.7,6.27114,81.00626,,Sooriyawewa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,7 Nov 2019,2019,Open
+21.0,7.0,134.1,6.28086,81.05662,,Andarawewa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,7 Nov 2019,2019,Open
+22.0,4.0,136.4,6.28831,81.0836,,Mattala,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",200.451,7 Nov 2019,2019,Open
+17.0,2.0,144.6,6.1559,81.09486,,Hambantota / Magampura,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",16.558 (E06),7 Nov 2019,2019,Open
+10.0,3.0,111.2,5.99468,80.52426,,Palatuwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,23 Feb 2020,2020,Open
+12.0,4.0,115.3,6.00873,80.60873,,Aparekka,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,23 Feb 2020,2020,Open
+13.0,7.0,119.8,6.06115,80.73245,,Beliatta,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,23 Feb 2020,2020,Open
+14.0,2.0,120.6,6.10067,80.78149,Tangalle- Weeraketiya Exit,Bedigama,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,23 Feb 2020,2020,Open
+15.0,4.0,121.6,6.12925,80.81907,,Kasagala,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV (section end 163.456),23 Feb 2020,2020,Open
+16.0,4.0,122.7,6.1873,80.87772,,Angunakolapelessa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,23 Feb 2020,2020,Open
+11.0,2.0,112.8,6.00391,80.56342,,Kapuduwa,"OSM ramp cluster (Geofabrik, 12 Oct 2026)",TBV,2 Jul 2021,2021,Open
