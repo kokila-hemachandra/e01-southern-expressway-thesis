@@ -1,0 +1,346 @@
+{
+ "updated": "2026-12-07",
+ "deadlines": [
+  {
+   "label": "Full draft due",
+   "date": "2027-06-01",
+   "note": "first week of June"
+  },
+  {
+   "label": "Thesis submission",
+   "date": "2027-07-02"
+  },
+  {
+   "label": "Defence",
+   "date": "2027-07-16"
+  }
+ ],
+ "freeze": "2027-05-15",
+ "gates": [
+  {
+   "date": "2026-12-20",
+   "label": "Supervisor agrees to the VIIRS-only design",
+   "status": "done"
+  },
+  {
+   "date": "2027-01-31",
+   "label": "Case 2 data: Survey Department delivery, or start fallback path",
+   "status": "todo"
+  },
+  {
+   "date": "2027-02-15",
+   "label": "RQ3 baseline split decided (VIIRS-era measure)",
+   "status": "todo"
+  },
+  {
+   "date": "2027-03-31",
+   "label": "Supervisor checkpoint on main results",
+   "status": "todo"
+  },
+  {
+   "date": "2027-05-15",
+   "label": "Results freeze: no new analysis after this date",
+   "status": "todo"
+  }
+ ],
+ "phases": [
+  {
+   "id": "0",
+   "name": "Lock the design",
+   "start": "2026-12-07",
+   "end": "2026-12-20",
+   "tasks": [
+    {
+     "t": "Design decisions confirmed (VIIRS-only, Part A, 33 divisions, opening year, population-weighted point)",
+     "s": "done",
+     "due": "2026-12-07"
+    },
+    {
+     "t": "Data dictionary updated to v1.7",
+     "s": "done",
+     "due": "2026-12-07"
+    },
+    {
+     "t": "Roadmap written and tracker set up",
+     "s": "done",
+     "due": "2026-12-07"
+    },
+    {
+     "t": "Commit decision file to docs/decisions/ on GitHub",
+     "s": "done",
+     "due": "2026-12-08"
+    },
+    {
+     "t": "Choose population raster (WorldPop 2010 or GHS-POP 2000/2010)",
+     "s": "todo",
+     "due": "2026-12-14"
+    },
+    {
+     "t": "Choose second VIIRS product (NASA Black Marble first choice)",
+     "s": "todo",
+     "due": "2026-12-14"
+    },
+    {
+     "t": "Supervisor meeting with the 28-slide deck: design approval",
+     "s": "done",
+     "due": "2026-12-18"
+    },
+    {
+     "t": "Revise the proposal to the new design",
+     "s": "todo",
+     "due": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "name": "Build the data",
+   "start": "2026-12-14",
+   "end": "2027-01-31",
+   "tasks": [
+    {
+     "t": "01b EOG VNL annual 2013 to 2025, zonal sums for 33 divisions",
+     "s": "todo",
+     "due": "2026-12-20"
+    },
+    {
+     "t": "01c EOG VNL monthly from Apr 2012 with cf_cvg filter",
+     "s": "todo",
+     "due": "2026-12-27"
+    },
+    {
+     "t": "01d Second VIIRS product for the same divisions",
+     "s": "todo",
+     "due": "2027-01-10"
+    },
+    {
+     "t": "02a Population-weighted points, treat_R10_pw and treat_R10_pw_full, centroid comparison",
+     "s": "todo",
+     "due": "2027-01-10"
+    },
+    {
+     "t": "Confirm Phase I opening date",
+     "s": "todo",
+     "due": "2027-01-10"
+    },
+    {
+     "t": "02b Distance bands and 500 m grid cells",
+     "s": "todo",
+     "due": "2027-01-17"
+    },
+    {
+     "t": "03 External control pools B and C",
+     "s": "todo",
+     "due": "2027-01-24"
+    },
+    {
+     "t": "04 GHSL/GAIA built-up, CHIRPS rainfall, population",
+     "s": "todo",
+     "due": "2027-01-28"
+    },
+    {
+     "t": "05 Merge into the final analysis panel",
+     "s": "todo",
+     "due": "2027-01-31"
+    },
+    {
+     "t": "Case 2 insurance: start georeferencing PP plans in QGIS",
+     "s": "todo",
+     "due": "2027-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Checks and description",
+   "start": "2027-02-01",
+   "end": "2027-02-15",
+   "tasks": [
+    {
+     "t": "Test V2.1 to V2.2 version change at 2021/22",
+     "s": "todo",
+     "due": "2027-02-05"
+    },
+    {
+     "t": "2022 crisis dip and 2021 dim-group spike checks",
+     "s": "todo",
+     "due": "2027-02-07"
+    },
+    {
+     "t": "Sigma convergence, maps of 2013, 2025 and growth",
+     "s": "todo",
+     "due": "2027-02-10"
+    },
+    {
+     "t": "Raw cohort trends and long-run side-by-side figure",
+     "s": "todo",
+     "due": "2027-02-13"
+    },
+    {
+     "t": "Decide the RQ3 baseline split",
+     "s": "todo",
+     "due": "2027-02-15"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Main estimation",
+   "start": "2027-02-16",
+   "end": "2027-03-22",
+   "tasks": [
+    {
+     "t": "RQ1 beta convergence 2013 to 2025 with cohort interaction",
+     "s": "todo",
+     "due": "2027-03-01"
+    },
+    {
+     "t": "RQ2 distance-band DiD, cells as a check",
+     "s": "todo",
+     "due": "2027-03-08"
+    },
+    {
+     "t": "RQ3 Callaway and Sant'Anna event study (2019, 2020 main; 2014 monthly)",
+     "s": "todo",
+     "due": "2027-03-22"
+    },
+    {
+     "t": "Part A: 2011 cohort DiD and 2011 break test (2000 to 2013)",
+     "s": "todo",
+     "due": "2027-03-22"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "name": "Robustness and Case 2",
+   "start": "2027-03-23",
+   "end": "2027-04-19",
+   "tasks": [
+    {
+     "t": "Window and period checks: end 2023, drop 2022, drop 2020 to 21",
+     "s": "todo",
+     "due": "2027-03-31"
+    },
+    {
+     "t": "Data checks: second VIIRS product, 500 m cells",
+     "s": "todo",
+     "due": "2027-04-05"
+    },
+    {
+     "t": "Definition checks: 5 and 15 km, centroid, first full year, 23 divisions",
+     "s": "todo",
+     "due": "2027-04-10"
+    },
+    {
+     "t": "Sample checks: drop Hambantota area, exclude coastal edges, GHSL/GAIA outcome",
+     "s": "todo",
+     "due": "2027-04-14"
+    },
+    {
+     "t": "Case 2 analysis on the chosen path (A, B, C or D)",
+     "s": "todo",
+     "due": "2027-04-19"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "name": "Write the full draft",
+   "start": "2027-04-20",
+   "end": "2027-06-05",
+   "tasks": [
+    {
+     "t": "Literature review finished (started in December)",
+     "s": "doing",
+     "due": "2027-02-28"
+    },
+    {
+     "t": "Data and methods chapter, with seam appendix",
+     "s": "todo",
+     "due": "2027-04-15"
+    },
+    {
+     "t": "Results chapters, Case 1 and Case 2",
+     "s": "todo",
+     "due": "2027-05-15"
+    },
+    {
+     "t": "Robustness and limitations chapter",
+     "s": "todo",
+     "due": "2027-05-25"
+    },
+    {
+     "t": "Introduction and conclusion",
+     "s": "todo",
+     "due": "2027-05-31"
+    },
+    {
+     "t": "Submit full draft",
+     "s": "todo",
+     "due": "2027-06-04"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Revise and defend",
+   "start": "2027-06-06",
+   "end": "2027-07-16",
+   "tasks": [
+    {
+     "t": "Revise from supervisor feedback; check citations and figures",
+     "s": "todo",
+     "due": "2027-06-25"
+    },
+    {
+     "t": "Tidy GitHub repo for reproducibility",
+     "s": "todo",
+     "due": "2027-06-28"
+    },
+    {
+     "t": "Submit the thesis",
+     "s": "todo",
+     "due": "2027-07-02"
+    },
+    {
+     "t": "Defence slides and two or three practice runs",
+     "s": "todo",
+     "due": "2027-07-14"
+    }
+   ]
+  }
+ ],
+ "routines": [
+  {
+   "name": "Every Friday",
+   "text": "Tell Claude what you finished. Tracker, data dictionary and Research Log are updated; push to GitHub."
+  },
+  {
+   "name": "Weekly What's New",
+   "text": "Video on the week's notebook; a tracker screenshot as the first slide."
+  },
+  {
+   "name": "After every notebook",
+   "text": "Save to GitHub and Google Drive; update the data dictionary."
+  },
+  {
+   "name": "Supervisor",
+   "text": "Meet at the end of Phase 0, Phase 3 and Phase 5 at least."
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-07",
+   "text": "Prof. Someya briefed on the VIIRS-only design and agreed to it. Gate passed; the design is approved for estimation. Phase 0: 5 of 8 tasks done."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Decision file 2026-12-07_design_change.md committed to docs/decisions/ on GitHub. Phase 0: 4 of 8 tasks done."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Tracker created. VIIRS-only design adopted; data dictionary v1.7; roadmap set to the June draft, 2 July submission and 16 July defence."
+  }
+ ]
+}
