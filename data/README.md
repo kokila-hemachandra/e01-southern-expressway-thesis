@@ -2,7 +2,7 @@
 
 Policy (2026-11-30): everything small enough is committed. Large raw files and restricted
 official data stay off GitHub and are recorded here, so the analysis stays reproducible.
-Local master copy: `D:\GSID\Research\03_Data\` (and Google Drive `E01_maps`).
+Local master copy (since 7 Dec 2026): large files in `data/raw/large/`, restricted files in `data/restricted/` inside this repo folder (both git-ignored), and Google Drive `E01_maps`. The old `D:\GSID\Research\03_Data\` folder is retired.
 
 ## Folder rules
 
@@ -16,23 +16,25 @@ Local master copy: `D:\GSID\Research\03_Data\` (and Google Drive `E01_maps`).
 
 ## File register
 
-| File (local path under `03_Data/`) | Size | Source | On GitHub? | Used in |
+| File (local path; large files under `data/raw/large/`) | Size | Source | On GitHub? | Used in |
 |---|---|---|---|---|
-| `01_raw/Chiovelli NTL/bloomtopcode_fix.zip` + extracted `DMSP1992-2025_bltcfix.tif` | 834 MB zip; 28-48 MB per tif | Chiovelli et al., *Economic Journal* 2026, ueaf134; Zenodo doi.org/10.5281/zenodo.20557570 (CC BY 4.0); downloaded 2026-11-09 | No (size) | 01a (main series) |
-| `01_raw/Chen_NTL/2000-2002_Version2.zip` | 89-145 MB each | Chen et al. (2021) | No (size) | 01b (robustness) |
+| `Chiovelli NTL/bloomtopcode_fix.zip` + extracted `DMSP1992-2025_bltcfix.tif` | 834 MB zip; 28-48 MB per tif | Chiovelli et al., *Economic Journal* 2026, ueaf134; Zenodo doi.org/10.5281/zenodo.20557570 (CC BY 4.0); downloaded 2026-11-09 | No (size) | 01a (main series) |
+| `Chen_NTL/2000-2002_Version2.zip` | 89-145 MB each | Chen et al. (2021) | No (size) | 01b (robustness) |
 | EOG VNL annual (VIIRS) | - | Google Earth Engine `ANNUAL_V21` (2013-2021), `ANNUAL_V22` (2022-2023); pulled in code | Zonal sums only | 01d |
 | Li NTL series | - | (add source) | (add) | 01c (diagnostic only) |
-| `01_raw/SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | HDX (Humanitarian Data Exchange), Sri Lanka admin boundaries | No (size) | 02, maps |
-| `01_raw/SL GADM/lka_admin_boundaries.xlsx` | 3.5 MB | same as above (attribute table) | Yes | 02 |
-| `01_raw/e01_interchanges.csv` | 3 KB | Own compilation (OSM ramps + RDA) | Yes | Treatment timing |
-| `00_Reports/E01_interchanges_phases.xlsx` | 276 KB | Own compilation: RDA records, Extraordinary Gazettes, news | Yes | Treatment timing |
-| `01_raw/lka_pd_2020_1km_ASCII_XYZ.zip` | 0.9 MB | (confirm: WorldPop population density 2020, 1 km) | Yes (small) | Exposure point (population-weighted) |
-| `00_Reports/2019 HIES - charts.xlsx`, `2019 HIES - district income gap.xlsx` | <0.3 MB | DCS, HIES 2019 | Yes | Context (Case 1) |
-| `00_Reports/2019 HIES.pdf` | 57 MB | DCS, HIES 2019 report | No (public report) | Context |
+| `SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | HDX (Humanitarian Data Exchange), Sri Lanka admin boundaries | No (size) | 02, maps |
+| `SL GADM/lka_admin_boundaries.xlsx` | 3.5 MB | same as above (attribute table) | Yes | 02 |
+| `e01_interchanges.csv` | 3 KB | Own compilation (OSM ramps + RDA) | Yes | Treatment timing |
+| `E01_interchanges_phases.xlsx` | 276 KB | Own compilation: RDA records, Extraordinary Gazettes, news | Yes | Treatment timing |
+| `lka_pd_2020_1km_ASCII_XYZ.zip` | 0.9 MB | (confirm: WorldPop population density 2020, 1 km) | Yes (small) | Exposure point (population-weighted) |
+| `2019 HIES - charts.xlsx`, `2019 HIES - district income gap.xlsx` | <0.3 MB | DCS, HIES 2019 | Yes | Context (Case 1) |
+| `2019 HIES.pdf` | 57 MB | DCS, HIES 2019 report | No (public report) | Context |
 | `E01_Data_Plan_Summary.xlsx` | 28 KB | Own data plan | Yes (in `docs/`) | Planning |
 | Sri Lanka OSM extract `sri-lanka-latest-free.shp.zip` | 365 MB | Geofabrik | No (size); Drive `E01_maps/data` | GIS maps |
 | GADM 4.1 `gadm41_LKA_0/2.json` | 0.1-0.7 MB | GADM 4.1 (used by the exploratory notebooks) | Yes, in `archive/exploratory/data/` | Old maps, DS divisions |
 | Chiovelli zonal sums, 33 DS divisions | - | Built in 01a (on Google Drive) | Yes, once copied to `data/processed/` | 02, 07 |
+| Survey Department request letters | - | Own correspondence | No (restricted), `data/restricted/survey_department/` | H4 |
+| Resettlement site list, RAP PDFs | - | ADB / RDA | No (restricted), `data/restricted/resettlement/` | H4 |
 | RDA data (fieldwork) | - | Road Development Authority | No (restricted) | H4 |
 | Survey Department spatial data | - | Survey Department of Sri Lanka (pending) | No (restricted) | H4 |
 | RAP documents / baseline | - | ADB / RDA | No (restricted) | H4 |
