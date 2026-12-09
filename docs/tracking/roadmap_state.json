@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "deadlines": [
   {
    "label": "Full draft due",
@@ -105,8 +105,23 @@
    "tasks": [
     {
      "t": "01d EOG VNL annual 2013 to 2025, zonal sums for 33 divisions (code/01_build_ntl/01d_ntl_viirs_vnl.ipynb)",
+     "s": "done",
+     "due": "2026-12-20"
+    },
+    {
+     "t": "00b COD-AB boundaries (OCHA, ds_pcode); match to GADM, flag area differences above 2%",
      "s": "todo",
      "due": "2026-12-20"
+    },
+    {
+     "t": "Re-run 01d Steps 6 and 8 to 10 on the COD-AB boundaries",
+     "s": "todo",
+     "due": "2026-12-22"
+    },
+    {
+     "t": "Test the 2021/22 VIIRS break: monthly (01e), Black Marble (01f), same-year V2.1 vs V2.2 if available; decide how to handle 2022",
+     "s": "todo",
+     "due": "2027-01-15"
     },
     {
      "t": "01e EOG VNL monthly from Apr 2012 with cf_cvg filter (new 01e notebook)",
@@ -340,6 +355,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-09",
+   "text": "01d built: EOG VNL annual panel 2013 to 2025 (429 rows). Finding: brightness-dependent drop at 2021/22 (rho +0.573, outside the placebo range); version change and economic crisis coincide. Added tasks: 00b COD-AB boundaries, re-run 01d on them, and the 2021/22 break test."
+  },
   {
    "date": "2026-12-08",
    "text": "Repo tidy done: code/README.md now has a notebook status table; 01b Chen stub marked dropped, 01c Li marked seam appendix only. Phase 0: 8 of 9 tasks done; proposal revision (20 Dec) remains."
