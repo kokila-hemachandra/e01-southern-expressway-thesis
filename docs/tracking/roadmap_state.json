@@ -114,7 +114,17 @@
      "due": "2026-12-20"
     },
     {
-     "t": "Re-run 01d Steps 6 and 8 to 10 on the COD-AB boundaries",
+     "t": "Report the new sample rule (deviation D2) to Prof. Someya",
+     "s": "todo",
+     "due": "2026-12-18"
+    },
+    {
+     "t": "02a: apply the sample rule (population-weighted point within 10 km; 5 and 20 km robustness; Colombo-core flag)",
+     "s": "todo",
+     "due": "2027-01-10"
+    },
+    {
+     "t": "Re-run 01d Steps 6 and 8 to 10 on the COD-AB boundaries and the new sample",
      "s": "todo",
      "due": "2026-12-22"
     },
@@ -355,6 +365,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-09",
+   "text": "Sample rule decided (deviation D2): population-weighted point within 10 km of E01 as the main sample, 5 and 20 km robustness; Colombo urban core excluded only as a robustness check. Replaces the fixed list of 33."
+  },
   {
    "date": "2026-12-09",
    "text": "01d built: EOG VNL annual panel 2013 to 2025 (429 rows). Finding: brightness-dependent drop at 2021/22 (rho +0.573, outside the placebo range); version change and economic crisis coincide. Added tasks: 00b COD-AB boundaries, re-run 01d on them, and the 2021/22 break test."
