@@ -120,7 +120,8 @@
     {
      "t": "00b COD-AB boundaries (OCHA, ds_pcode); match to GADM, flag area differences above 2%",
      "s": "done",
-     "due": "2026-12-20"
+     "due": "2026-12-20",
+     "finished": "2026-12-09"
     },
     {
      "t": "Report the new sample rule (deviation D2) to Prof. Someya",
@@ -129,8 +130,9 @@
     },
     {
      "t": "02a: apply the sample rule (population-weighted point within 10 km; 5 and 20 km robustness; Colombo-core flag)",
-     "s": "todo",
-     "due": "2027-01-10"
+     "s": "done",
+     "due": "2027-01-10",
+     "finished": "2026-12-09"
     },
     {
      "t": "Re-run 01d Steps 6 and 8 to 10 on the COD-AB boundaries and the new sample",
@@ -159,8 +161,9 @@
     },
     {
      "t": "02a Population-weighted points, treat_R10_pw and treat_R10_pw_full, centroid comparison (code/02_build_panel/)",
-     "s": "todo",
-     "due": "2027-01-10"
+     "s": "done",
+     "due": "2027-01-10",
+     "finished": "2026-12-09"
     },
     {
      "t": "Confirm Phase I opening date",
@@ -295,8 +298,8 @@
    "end": "2027-06-05",
    "tasks": [
     {
-     "t": "Literature review finished (started in December)",
-     "s": "doing",
+     "t": "Write the literature review",
+     "s": "todo",
      "due": "2027-02-28"
     },
     {
@@ -376,11 +379,15 @@
  "log": [
   {
    "date": "2026-12-09",
+   "text": "02a complete: population-weighted points (GHS-POP 2010), sample on E01 + E06 network (51 divisions; Embilipitiya leaves, 19 enter) and treatment cohorts (2011: 24, 2014: 7, 2019: 3, 2020: 8, never within 10 km: 9). Done well ahead of the 10 Jan plan."
+  },
+  {
+   "date": "2026-12-09",
    "text": "00b complete: COD-AB candidate frame of 93 DS divisions within 25 km of E01 (8 districts) saved with ds_pcode; GADM vs COD-AB comparison and map saved."
   },
   {
    "date": "2026-12-09",
-   "text": "Tracker now marks work done ahead of plan: a blue EARLY tag on tasks started before their planned start (the phase start unless a task has its own), and on the timeline a blue lead-in where a phase began early. 01d and the literature review are the first early starts."
+   "text": "Tracker now marks work done ahead of plan: a blue EARLY tag on tasks started before their planned start (the phase start unless a task has its own), and on the timeline a blue lead-in where a phase began early. 01d and 00b are the first early starts."
   },
   {
    "date": "2026-12-09",

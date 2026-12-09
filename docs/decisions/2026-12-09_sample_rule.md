@@ -36,3 +36,11 @@ The exact list is fixed in notebook 02a, once the population-weighted points (GH
 - Untreated divisions inside the corridor (within 10 km of E01 but more than 10 km from any interchange) can serve as controls.
 - Case 2 is unaffected (its units come from RAP and fieldwork data).
 - 01d is re-run on the new sample after 00b and 02a; the downloaded rasters are reused.
+
+## Addendum (9 Dec 2026, notebook 02a)
+
+- **Distance network:** E01 **plus the E06 Hambantota link** (Andarawewa to Hambantota/Magampura). E06 opened with the Mattala–Hambantota section on 7 Nov 2019, is the only expressway access to Hambantota, and its interchange is already in the treatment rule. Only Hambantota depends on this (13.73 km from E01, 1.66 km from E06).
+- **Nodal flag:** `nodal_colombo` = all divisions of Colombo district (nodal-district rule, after Ghani, Goswami and Kerr 2016). Robustness only.
+- **Result:** main sample 51 divisions (Colombo 5, Kalutara 10, Galle 18, Matara 10, Hambantota 8); 24 at 5 km; 75 at 20 km; 46 without Colombo district. Versus the old 33: 32 stay, Embilipitiya leaves (16.69 km), 19 enter.
+- **Treatment cohorts (opening year):** 2011: 24, 2014: 7, 2019: 3, 2020: 8, never treated within 10 km: 9 (near-misses, 10.0–11.4 km from an exit). No fallback to the nearest exit.
+- **Files:** `data/processed/e01_boundaries_codab.gpkg` (layers `ds_panel_attrs_codab`, `ds_points_pw`), `output/tables/02a_sample_and_treatment.csv`.
