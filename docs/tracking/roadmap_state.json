@@ -53,42 +53,50 @@
     {
      "t": "Design decisions confirmed (VIIRS-only, Part A, 33 divisions, opening year, population-weighted point)",
      "s": "done",
-     "due": "2026-12-07"
+     "due": "2026-12-07",
+     "finished": "2026-12-07"
     },
     {
      "t": "Data dictionary updated to v1.7",
      "s": "done",
-     "due": "2026-12-07"
+     "due": "2026-12-07",
+     "finished": "2026-12-07"
     },
     {
      "t": "Roadmap written and tracker set up",
      "s": "done",
-     "due": "2026-12-07"
+     "due": "2026-12-07",
+     "finished": "2026-12-07"
     },
     {
      "t": "Commit decision file to docs/decisions/ on GitHub",
      "s": "done",
-     "due": "2026-12-08"
+     "due": "2026-12-08",
+     "finished": "2026-12-07"
     },
     {
      "t": "Choose population raster: GHS-POP R2023A 2010 (main); WorldPop 2010 and GHS-POP 2000 (robustness)",
      "s": "done",
-     "due": "2026-12-14"
+     "due": "2026-12-14",
+     "finished": "2026-12-07"
     },
     {
      "t": "Choose second VIIRS product: NASA Black Marble VNP46A4/A3 (robustness)",
      "s": "done",
-     "due": "2026-12-14"
+     "due": "2026-12-14",
+     "finished": "2026-12-07"
     },
     {
      "t": "Repo tidy: mark 01b_ntl_chen stub as dropped and 01c_ntl_li as seam appendix in code/README.md",
      "s": "done",
-     "due": "2026-12-14"
+     "due": "2026-12-14",
+     "finished": "2026-12-08"
     },
     {
      "t": "Supervisor meeting with the 28-slide deck: design approval",
      "s": "done",
-     "due": "2026-12-18"
+     "due": "2026-12-18",
+     "finished": "2026-12-07"
     },
     {
      "t": "Revise the proposal to the new design",
@@ -106,11 +114,12 @@
     {
      "t": "01d EOG VNL annual 2013 to 2025, zonal sums for 33 divisions (code/01_build_ntl/01d_ntl_viirs_vnl.ipynb)",
      "s": "done",
-     "due": "2026-12-20"
+     "due": "2026-12-20",
+     "finished": "2026-12-09"
     },
     {
      "t": "00b COD-AB boundaries (OCHA, ds_pcode); match to GADM, flag area differences above 2%",
-     "s": "todo",
+     "s": "done",
      "due": "2026-12-20"
     },
     {
@@ -365,6 +374,14 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-09",
+   "text": "00b complete: COD-AB candidate frame of 93 DS divisions within 25 km of E01 (8 districts) saved with ds_pcode; GADM vs COD-AB comparison and map saved."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Tracker now marks work done ahead of plan: a blue EARLY tag on tasks started before their planned start (the phase start unless a task has its own), and on the timeline a blue lead-in where a phase began early. 01d and the literature review are the first early starts."
+  },
   {
    "date": "2026-12-09",
    "text": "Sample rule decided (deviation D2): population-weighted point within 10 km of E01 as the main sample, 5 and 20 km robustness; Colombo urban core excluded only as a robustness check. Replaces the fixed list of 33."
