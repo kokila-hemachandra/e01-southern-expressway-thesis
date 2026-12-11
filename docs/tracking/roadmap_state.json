@@ -229,8 +229,9 @@
     },
     {
      "t": "02b Distance bands and 500 m grid cells",
-     "s": "todo",
-     "due": "2027-01-17"
+     "s": "done",
+     "due": "2027-01-17",
+     "finished": "2026-12-12"
     },
     {
      "t": "02c External control pools B and C",
@@ -461,6 +462,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-12",
+   "text": "02b done: land-clipped bands 0-5 to 15-20 km (E01 + E06 and E01 only), 31,832 grid cells on the EOG pixel lattice with treatment timing, and band, band x segment and cell light panels for three products. 2021/22: the near-road band fell most in all three products; EOG annual doubles the fall, so D3 also matters for RQ2."
+  },
   {
    "date": "2026-12-11",
    "text": "Tracker: a finished phase now shows its actual dates. The black bar runs from the actual start to the last task's finish date, the planned span is faded, and a dotted line marks how far ahead of the planned end it finished. The phase card says \"finished [date] · N days early\"."
