@@ -141,9 +141,15 @@
      "finished": "2026-12-11"
     },
     {
-     "t": "Test the 2021/22 VIIRS break: monthly (01e), Black Marble (01f), same-year V2.1 vs V2.2 if available; decide how to handle 2022",
+     "t": "Test the 2021/22 VIIRS break: monthly (01e), Black Marble (01f); decision moved to D3",
+     "s": "done",
+     "due": "2027-01-15",
+     "finished": "2026-12-11"
+    },
+    {
+     "t": "Decide D3 with Prof. Someya: how 2022 onward enters the regressions (A EOG annual to 2021, B EOG monthly annualised 2013-2025, C Black Marble 2012-2024)",
      "s": "todo",
-     "due": "2027-01-15"
+     "due": "2026-12-18"
     },
     {
      "t": "01e EOG VNL monthly from Apr 2012 with cf_cvg filter (new 01e notebook)",
@@ -158,8 +164,9 @@
     },
     {
      "t": "01f Second VIIRS product for the same divisions (new 01f notebook)",
-     "s": "todo",
-     "due": "2027-01-10"
+     "s": "done",
+     "due": "2027-01-10",
+     "finished": "2026-12-11"
     },
     {
      "t": "02a Population-weighted points, treat_R10_pw and treat_R10_pw_full, centroid comparison (code/02_build_panel/)",
@@ -379,6 +386,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-11",
+   "text": "01f built: Black Marble VNP46A4 panel 2012 to 2025 (93 divisions). 2021/22 on the main sample: Black Marble -3.0% (rho -0.280), EOG monthly -7.0% (rho +0.168), EOG annual -13.9% (rho +0.613). The dim-divisions pattern is a V2.2 artefact; real fall about 3 to 7%. Black Marble 2025 is a processing break. Break test done; decision D3 added for the meeting with Prof. Someya (18 Dec)."
+  },
   {
    "date": "2026-12-11",
    "text": "01e built: monthly VCMCFG panel Apr 2012 to Sep 2026 (93 divisions x 174 months). 2021/22 test: monthly V1 shows a real fall (-7.0%) with no brightness pattern (rho +0.168); annual shows -13.9% and rho +0.613, so part of the annual drop is a version artefact. Fall starts Feb-Mar 2022 and lasts 12 months, matching the crisis. Black Marble (01f) is the third check."
