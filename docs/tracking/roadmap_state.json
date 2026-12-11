@@ -147,8 +147,9 @@
     },
     {
      "t": "01e EOG VNL monthly from Apr 2012 with cf_cvg filter (new 01e notebook)",
-     "s": "todo",
-     "due": "2026-12-27"
+     "s": "done",
+     "due": "2026-12-27",
+     "finished": "2026-12-11"
     },
     {
      "t": "Create NASA Earthdata account and token (store in Colab Secrets)",
@@ -378,6 +379,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-11",
+   "text": "01e built: monthly VCMCFG panel Apr 2012 to Sep 2026 (93 divisions x 174 months). 2021/22 test: monthly V1 shows a real fall (-7.0%) with no brightness pattern (rho +0.168); annual shows -13.9% and rho +0.613, so part of the annual drop is a version artefact. Fall starts Feb-Mar 2022 and lasts 12 months, matching the crisis. Black Marble (01f) is the third check."
+  },
   {
    "date": "2026-12-11",
    "text": "01d re-run on COD-AB (Part B): panel of 93 divisions x 13 years with 02a flags; 2021/22 brightness-dependent drop confirmed on the main sample (rho +0.613). Drive, computer and GitHub in sync."
