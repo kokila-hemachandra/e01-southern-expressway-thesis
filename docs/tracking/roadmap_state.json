@@ -1,43 +1,80 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "deadlines": [
   {
+   "id": "DL1",
+   "phase": "5",
    "label": "Full draft due",
    "date": "2027-06-01",
-   "note": "first week of June"
+   "note": "first week of June",
+   "status": "todo"
   },
   {
+   "id": "DL2",
+   "phase": "6",
    "label": "Thesis submission",
-   "date": "2027-07-02"
+   "date": "2027-07-02",
+   "status": "todo"
   },
   {
+   "id": "DL3",
+   "phase": "6",
    "label": "Defence",
-   "date": "2027-07-16"
+   "date": "2027-07-16",
+   "status": "todo"
   }
  ],
  "freeze": "2027-05-15",
  "gates": [
   {
+   "id": "G1",
+   "phase": "0",
    "date": "2026-12-20",
    "label": "Supervisor agrees to the VIIRS-only design",
-   "status": "done"
+   "status": "done",
+   "finished": "2026-12-07",
+   "outcome": "Prof. Someya approved the design at the 7 Dec meeting (28-slide deck)"
   },
   {
+   "id": "G2",
+   "phase": "1",
+   "date": "2026-12-09",
+   "label": "Sample rule (deviation D2)",
+   "status": "done",
+   "finished": "2026-12-09",
+   "outcome": "Population-weighted point within 10 km of E01; 5 and 20 km robustness. Still to report to Prof. Someya"
+  },
+  {
+   "id": "G3",
+   "phase": "1",
+   "date": "2026-12-18",
+   "label": "D3 with Prof. Someya: how 2022 onward enters the regressions (A, B or C)",
+   "status": "todo"
+  },
+  {
+   "id": "G4",
+   "phase": "1",
    "date": "2027-01-31",
    "label": "Case 2 data: Survey Department delivery, or start fallback path",
    "status": "todo"
   },
   {
+   "id": "G5",
+   "phase": "2",
    "date": "2027-02-15",
    "label": "RQ3 baseline split decided (VIIRS-era measure)",
    "status": "todo"
   },
   {
-   "date": "2027-03-31",
+   "id": "G6",
+   "phase": "3",
+   "date": "2027-03-22",
    "label": "Supervisor checkpoint on main results",
    "status": "todo"
   },
   {
+   "id": "G7",
+   "phase": "5",
    "date": "2027-05-15",
    "label": "Results freeze: no new analysis after this date",
    "status": "todo"
@@ -93,6 +130,9 @@
      "finished": "2026-12-08"
     },
     {
+     "ms": [
+      "G1"
+     ],
      "t": "Supervisor meeting with the 28-slide deck: design approval",
      "s": "done",
      "due": "2026-12-18",
@@ -100,8 +140,9 @@
     },
     {
      "t": "Revise the proposal to the new design",
-     "s": "todo",
-     "due": "2026-12-20"
+     "s": "done",
+     "due": "2026-12-20",
+     "finished": "2026-12-11"
     }
    ]
   },
@@ -129,6 +170,9 @@
      "due": "2026-12-18"
     },
     {
+     "ms": [
+      "G2"
+     ],
      "t": "02a: apply the sample rule (population-weighted point within 10 km; 5 and 20 km robustness; Colombo-core flag)",
      "s": "done",
      "due": "2027-01-10",
@@ -147,6 +191,9 @@
      "finished": "2026-12-11"
     },
     {
+     "ms": [
+      "G3"
+     ],
      "t": "Decide D3 with Prof. Someya: how 2022 onward enters the regressions (A EOG annual to 2021, B EOG monthly annualised 2013-2025, C Black Marble 2012-2024)",
      "s": "todo",
      "due": "2026-12-18"
@@ -201,6 +248,9 @@
      "due": "2027-01-31"
     },
     {
+     "ms": [
+      "G4"
+     ],
      "t": "Case 2 insurance: start georeferencing PP plans in QGIS",
      "s": "todo",
      "due": "2027-01-31"
@@ -235,6 +285,9 @@
      "due": "2027-02-13"
     },
     {
+     "ms": [
+      "G5"
+     ],
      "t": "Decide the RQ3 baseline split",
      "s": "todo",
      "due": "2027-02-15"
@@ -264,6 +317,14 @@
     },
     {
      "t": "Part A: 2011 cohort DiD and 2011 break test, 2000 to 2013 (04_chow_test.ipynb)",
+     "s": "todo",
+     "due": "2027-03-22"
+    },
+    {
+     "ms": [
+      "G6"
+     ],
+     "t": "Supervisor checkpoint meeting with Prof. Someya on the main results (RQ1 to RQ3, Part A)",
      "s": "todo",
      "due": "2027-03-22"
     }
@@ -306,7 +367,7 @@
    "id": "5",
    "name": "Write the full draft",
    "start": "2027-04-20",
-   "end": "2027-06-05",
+   "end": "2027-06-01",
    "tasks": [
     {
      "t": "Write the literature review",
@@ -319,6 +380,9 @@
      "due": "2027-04-15"
     },
     {
+     "ms": [
+      "G7"
+     ],
      "t": "Results chapters, Case 1 and Case 2",
      "s": "todo",
      "due": "2027-05-15"
@@ -334,16 +398,19 @@
      "due": "2027-05-31"
     },
     {
+     "ms": [
+      "DL1"
+     ],
      "t": "Submit full draft",
      "s": "todo",
-     "due": "2027-06-04"
+     "due": "2027-06-01"
     }
    ]
   },
   {
    "id": "6",
    "name": "Revise and defend",
-   "start": "2027-06-06",
+   "start": "2027-06-02",
    "end": "2027-07-16",
    "tasks": [
     {
@@ -357,11 +424,17 @@
      "due": "2027-06-28"
     },
     {
+     "ms": [
+      "DL2"
+     ],
      "t": "Submit the thesis",
      "s": "todo",
      "due": "2027-07-02"
     },
     {
+     "ms": [
+      "DL3"
+     ],
      "t": "Defence slides and two or three practice runs",
      "s": "todo",
      "due": "2027-07-14"
@@ -391,6 +464,30 @@
   {
    "date": "2026-12-11",
    "text": "Ticked two tasks finished early: NASA Earthdata token (stored in Colab Secrets) and the V2.1 to V2.2 test (done in 01e and 01f). Started 02b distance bands and grid cells."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "G6 supervisor checkpoint moved from 31 Mar to 22 Mar, the end of Phase 3, and linked to a new Phase 3 task for the meeting."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Phase 5 now ends on 1 Jun at DL1 (was 5 Jun); Phase 6 starts 2 Jun (was 6 Jun)."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Submit full draft task moved from 4 Jun to 1 Jun to match deadline DL1."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Tracker: each gate (G1 to G7) and deadline (DL1 to DL3) now sits on the row of the phase it belongs to, with its code above the marker. The linked task carries the same code chip, and the list names the phase and task."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Tracker: deadlines (flags) and decision gates (diamonds) now have their own timeline rows and list. Completed ones show DECIDED or MET with the date. Added the D2 sample rule (decided 9 Dec) and the D3 decision (18 Dec) as gates."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Revised research proposal drafted for the VIIRS-only design, 9 days before the 20 Dec due date. Phase 0 (Lock the design): 9 of 9 tasks done, phase complete."
   },
   {
    "date": "2026-12-11",
