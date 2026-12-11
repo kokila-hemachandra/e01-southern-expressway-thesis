@@ -136,8 +136,9 @@
     },
     {
      "t": "Re-run 01d Steps 6 and 8 to 10 on the COD-AB boundaries and the new sample",
-     "s": "todo",
-     "due": "2026-12-22"
+     "s": "done",
+     "due": "2026-12-22",
+     "finished": "2026-12-11"
     },
     {
      "t": "Test the 2021/22 VIIRS break: monthly (01e), Black Marble (01f), same-year V2.1 vs V2.2 if available; decide how to handle 2022",
@@ -377,6 +378,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-11",
+   "text": "01d re-run on COD-AB (Part B): panel of 93 divisions x 13 years with 02a flags; 2021/22 brightness-dependent drop confirmed on the main sample (rho +0.613). Drive, computer and GitHub in sync."
+  },
   {
    "date": "2026-12-09",
    "text": "02a complete: population-weighted points (GHS-POP 2010), sample on E01 + E06 network (51 divisions; Embilipitiya leaves, 19 enter) and treatment cohorts (2011: 24, 2014: 7, 2019: 3, 2020: 8, never within 10 km: 9). Done well ahead of the 10 Jan plan."
