@@ -463,6 +463,10 @@
  "log": [
   {
    "date": "2026-12-11",
+   "text": "Tracker: a finished phase now shows its actual dates. The black bar runs from the actual start to the last task's finish date, the planned span is faded, and a dotted line marks how far ahead of the planned end it finished. The phase card says \"finished [date] · N days early\"."
+  },
+  {
+   "date": "2026-12-11",
    "text": "Ticked two tasks finished early: NASA Earthdata token (stored in Colab Secrets) and the V2.1 to V2.2 test (done in 01e and 01f). Started 02b distance bands and grid cells."
   },
   {
