@@ -159,8 +159,9 @@
     },
     {
      "t": "Create NASA Earthdata account and token (store in Colab Secrets)",
-     "s": "todo",
-     "due": "2027-01-05"
+     "s": "done",
+     "due": "2027-01-05",
+     "finished": "2026-12-11"
     },
     {
      "t": "01f Second VIIRS product for the same divisions (new 01f notebook)",
@@ -214,8 +215,9 @@
    "tasks": [
     {
      "t": "Test V2.1 to V2.2 version change at 2021/22",
-     "s": "todo",
-     "due": "2027-02-05"
+     "s": "done",
+     "due": "2027-02-05",
+     "finished": "2026-12-11"
     },
     {
      "t": "2022 crisis dip and 2021 dim-group spike checks",
@@ -386,6 +388,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-11",
+   "text": "Ticked two tasks finished early: NASA Earthdata token (stored in Colab Secrets) and the V2.1 to V2.2 test (done in 01e and 01f). Started 02b distance bands and grid cells."
+  },
   {
    "date": "2026-12-11",
    "text": "01f built: Black Marble VNP46A4 panel 2012 to 2025 (93 divisions). 2021/22 on the main sample: Black Marble -3.0% (rho -0.280), EOG monthly -7.0% (rho +0.168), EOG annual -13.9% (rho +0.613). The dim-divisions pattern is a V2.2 artefact; real fall about 3 to 7%. Black Marble 2025 is a processing break. Break test done; decision D3 added for the meeting with Prof. Someya (18 Dec)."
