@@ -234,6 +234,11 @@
      "finished": "2026-12-12"
     },
     {
+     "t": "Before the next new notebook: discuss the 9 main-sample divisions crossed by E01 but never treated under the 10 km exit rule (e.g. Walallawita): access-control argument, not-yet-treated controls, R15, drop-9 and distance-to-exit checks",
+     "s": "todo",
+     "due": "2027-01-17"
+    },
+    {
      "t": "02c External control pools B and C",
      "s": "todo",
      "due": "2027-01-24"
@@ -462,6 +467,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-14",
+   "text": "Added a reminder task: discuss the never-treated divisions crossed by E01 (10 km exit-access rule) before starting the next notebook."
+  },
   {
    "date": "2026-12-12",
    "text": "02b done: land-clipped bands 0-5 to 15-20 km (E01 + E06 and E01 only), 31,832 grid cells on the EOG pixel lattice with treatment timing, and band, band x segment and cell light panels for three products. 2021/22: the near-road band fell most in all three products; EOG annual doubles the fall, so D3 also matters for RQ2."
