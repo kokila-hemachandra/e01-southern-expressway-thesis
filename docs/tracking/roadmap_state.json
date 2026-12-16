@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "deadlines": [
   {
    "id": "DL1",
@@ -42,7 +42,7 @@
    "label": "Sample rule (deviation D2)",
    "status": "done",
    "finished": "2026-12-09",
-   "outcome": "Population-weighted point within 10 km of E01; 5 and 20 km robustness. Still to report to Prof. Someya"
+   "outcome": "Population-weighted point within 10 km of E01; 5 and 20 km robustness. Reported to Prof. Someya on 15 Dec"
   },
   {
    "id": "G3",
@@ -166,8 +166,9 @@
     },
     {
      "t": "Report the new sample rule (deviation D2) to Prof. Someya",
-     "s": "todo",
-     "due": "2026-12-18"
+     "s": "done",
+     "due": "2026-12-18",
+     "finished": "2026-12-15"
     },
     {
      "ms": [
@@ -467,6 +468,14 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "text": "01f Part B: Black Marble monthly (VNP46A3) built, 179 months, usable Jan 2012 to Dec 2024 (processing break from Jan 2025). Thin series (24% of main-sample division-months cloud-flagged). 2022 timing confirmed by two monthly products: turn negative in Mar 2022, trough Nov 2022 to Jan 2023, recovery from Mar 2023; corridor 2021-22 -4.5%."
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Reported the new sample rule (deviation D2) to Prof. Someya, 3 days before the 18 Dec due date."
+  },
   {
    "date": "2026-12-14",
    "text": "Added a reminder task: discuss the never-treated divisions crossed by E01 (10 km exit-access rule) before starting the next notebook."
