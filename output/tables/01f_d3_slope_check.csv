@@ -1,0 +1,5 @@
+series,r_growth_vs_benchmark,growth_slope_vs_benchmark,convergence_slope,median_growth
+EOG annual V2.1 (benchmark),1.0,1.0,-0.316,0.82
+Black Marble annual (main),0.876,1.12,-0.324,0.56
+"Black Marble monthly, annualised",0.771,0.61,-0.129,0.44
+"EOG monthly, annualised",0.794,0.33,-0.091,0.7
