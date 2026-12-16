@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "deadlines": [
   {
    "id": "DL1",
@@ -49,7 +49,9 @@
    "phase": "1",
    "date": "2026-12-18",
    "label": "D3 with Prof. Someya: how 2022 onward enters the regressions (A, B or C)",
-   "status": "todo"
+   "status": "done",
+   "finished": "2026-12-16",
+   "outcome": "Confirmed 16 Dec: main series Black Marble annual 2012-2024; robustness EOG annual V2.1 to 2021; monthly series for timing only"
   },
   {
    "id": "G4",
@@ -202,8 +204,9 @@
       "G3"
      ],
      "t": "Decide D3 with Prof. Someya: how 2022 onward enters the regressions (A EOG annual to 2021, B EOG monthly annualised 2013-2025, C Black Marble 2012-2024)",
-     "s": "todo",
-     "due": "2026-12-18"
+     "s": "done",
+     "due": "2026-12-18",
+     "finished": "2026-12-16"
     },
     {
      "t": "01e EOG VNL monthly from Apr 2012 with cf_cvg filter (new 01e notebook)",
@@ -242,8 +245,9 @@
     },
     {
      "t": "Before the next new notebook: discuss the 9 main-sample divisions crossed by E01 but never treated under the 10 km exit rule (e.g. Walallawita): access-control argument, not-yet-treated controls, R15, drop-9 and distance-to-exit checks",
-     "s": "todo",
-     "due": "2027-01-17"
+     "s": "done",
+     "due": "2027-01-17",
+     "finished": "2026-12-16"
     },
     {
      "t": "02c External control pools B and C",
@@ -474,6 +478,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "text": "The 9 never-treated divisions decided (D2 addendum): 3 crossed by E01 (Walallawita, Kalutara, Ambalantota) kept but not used as controls; 6 near-misses stay as controls; Hakmana flagged as a cut-off case; cut-off band robustness added; external controls (02c) essential. Ready to start 02c."
+  },
   {
    "date": "2026-12-16",
    "text": "D3 confirmed with Prof. Someya: main series Black Marble annual 2012-2024; robustness EOG annual V2.1 to 2021; monthly series for timing only. 01f complete."
