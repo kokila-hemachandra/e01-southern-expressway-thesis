@@ -171,6 +171,11 @@
      "finished": "2026-12-15"
     },
     {
+     "t": "Confirm D3 with Prof. Someya: working choice B (EOG monthly totalled per year, 2013-2025) made 16 Dec; robustness C (Black Marble 2012-2024) and A (EOG annual to 2021)",
+     "s": "todo",
+     "due": "2026-12-18"
+    },
+    {
      "ms": [
       "G2"
      ],
@@ -468,6 +473,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "text": "D3 working decision: main series B (EOG monthly V1 totalled per year, 2013-2025); C (Black Marble annual 2012-2024) and A (EOG annual to 2021) as pre-specified robustness. Decision file pushed; dictionary v1.22; defence log D04 drafted. To confirm with Prof. Someya."
+  },
   {
    "date": "2026-12-16",
    "text": "01f Part B: Black Marble monthly (VNP46A3) built, 179 months, usable Jan 2012 to Dec 2024 (processing break from Jan 2025). Thin series (24% of main-sample division-months cloud-flagged). 2022 timing confirmed by two monthly products: turn negative in Mar 2022, trough Nov 2022 to Jan 2023, recovery from Mar 2023; corridor 2021-22 -4.5%."
