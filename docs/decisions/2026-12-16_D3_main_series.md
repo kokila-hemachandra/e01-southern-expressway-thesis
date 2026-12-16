@@ -1,6 +1,6 @@
-# D3 — Main VIIRS series (decided 16 Dec 2026)
+# D3 — Main VIIRS series (decided and confirmed 16 Dec 2026)
 
-**Status:** decided by Kokila on 16 Dec 2026; to confirm with Prof. Someya (by 18 Dec).
+**Status:** decided by Kokila on 16 Dec 2026; **confirmed with Prof. Someya on 16 Dec 2026.**
 **History:** a first working choice the same day was EOG monthly totalled per year (B). It was replaced after the measurement check below, before any treatment estimate.
 
 ## Problem
