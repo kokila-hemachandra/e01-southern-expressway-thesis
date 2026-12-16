@@ -171,7 +171,7 @@
      "finished": "2026-12-15"
     },
     {
-     "t": "Confirm D3 with Prof. Someya: working choice B (EOG monthly totalled per year, 2013-2025) made 16 Dec; robustness C (Black Marble 2012-2024) and A (EOG annual to 2021)",
+     "t": "Confirm D3 with Prof. Someya: main = Black Marble annual 2012-2024 (decided 16 Dec); robustness EOG annual V2.1 to 2021; monthly series for timing only",
      "s": "todo",
      "due": "2026-12-18"
     },
@@ -473,6 +473,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "text": "D3 revised: main = Black Marble annual 2012-2024; robustness EOG annual V2.1 to 2021; both monthly series for timing only. Reason: measurement check against the filtered benchmark (monthly series compress dim-division growth: slope 0.33 and 0.61 vs 1.12 for Black Marble annual)."
+  },
   {
    "date": "2026-12-16",
    "text": "D3 working decision: main series B (EOG monthly V1 totalled per year, 2013-2025); C (Black Marble annual 2012-2024) and A (EOG annual to 2021) as pre-specified robustness. Decision file pushed; dictionary v1.22; defence log D04 drafted. To confirm with Prof. Someya."
