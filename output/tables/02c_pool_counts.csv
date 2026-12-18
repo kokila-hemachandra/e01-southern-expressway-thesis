@@ -1,0 +1,12 @@
+,donut_15km,donut_25km,donut_35km
+main_sample,51,51,51
+excl_no_pop,1,1,1
+excl_north_east,77,77,77
+excl_colombo,8,8,8
+excl_donut,10,23,36
+excl_exit_access,7,4,2
+poolB_E04_2022,9,9,9
+poolB_construction,3,3,1
+poolB_planned,11,10,9
+poolC_candidate,162,153,145
+total,339,339,339
