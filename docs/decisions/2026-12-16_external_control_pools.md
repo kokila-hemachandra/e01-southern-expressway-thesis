@@ -23,3 +23,32 @@ All other divisions passing the rules, outside Pool B. Matching on 2012–2013 B
 ## Role in estimation (fixed before estimating)
 - Main: Callaway–Sant'Anna, internal comparison (not-yet-treated E01 divisions + 6 near-misses).
 - Robustness 1: + Pool B. Robustness 2: + matched Pool C.
+
+---
+
+## Addendum — 18–19 Dec 2026: built pools and measurement-based design (decided by Kokila, 19 Dec)
+**Status:** decided by Kokila, 19 Dec 2026. The 2021 end of the external window is to be confirmed with Prof. Someya. Evidence: notebook `02c_control_pools.ipynb`, Steps 3–8d.
+
+### Pools as built (donut 25 km; access radius 10 km from the population-weighted point)
+- Network: OSM (Geofabrik), cleaned. 38 exits after merging carriageway duplicates (E01 22, E02 5, E03 6, E04 5). B658 (mis-tagged B road) dropped; Colombo urban links have no exits.
+- **Ruwanpura I (Kahathuduwa–Ingiriya) dropped from Pool B:** 0% of its length lies outside the 25 km donut.
+- **CEP-4 (Kurunegala–Dambulla) classed "planned only":** OSM tags it under construction, but Cabinet approved Phase 4 only in March 2026. OSM has 15.9 of 58.6 km, so it is extended to Dambulla with an approximate line (Galewela, Dambulla division points). Ruwanpura II is also approximate.
+- National population-weighted points (GHS-POP 2010) for all 339 divisions reproduce 02a exactly (0.0 m) for the 93 frame divisions.
+- Counts (donut 25 km): main sample 51; Pool B 14 (construction started 3: Attanagalla, Minuwangoda, Rambukkana; planned only 11: Ibbagamuwa, Rideegama, Galewela, Pallepola, Dambulla, and 6 Ratnapura divisions on Ruwanpura II); E04 2022 cohort 9; Pool C candidates 152; excluded: North/East 77, donut 23, Colombo 8, other expressway exit 4, no population 1 (Islands North).
+
+### Measurement finding (Steps 8–8d)
+- Black Marble annual has a detection floor: pixels are 0 or at least about 0.5 nW. The share of lit pixels varies by year (dip in 2013; jump in 2022–23 in every group).
+- Dim divisions are hit hardest. 2021→22 total light: Pool C +32%, main sample −3%. The 2022/2021 ratio falls with brightness, and at the same brightness the main sample still rises less than Pool C (regional gap in 2022).
+- The main series is unaffected: national pixels are identical to 01f; division totals agree within 0.01% (a few small divisions differ by 1–2 boundary pixels).
+
+### Design for external comparisons
+1. **Window 2012–2021** for every external-pool estimate. 2022–2024 only in the internal (main) analysis.
+2. **Common support:** drop Pool C divisions dimmer than the dimmest main-sample division (mean light 2012–2014).
+3. **Matching variables:** mean light 2012–2014 (log; not 2013 alone, a dip year), Census 2012 population and density, distance to Colombo, coastal location, elevation/ruggedness.
+4. **Estimation:** main external check = doubly robust Callaway–Sant'Anna with these covariates (Sant'Anna & Zhao 2020); second check = explicit propensity-score matched list (1–3 neighbours, caliper 0.2 SD of the logit).
+5. **Checks:** SMD < 0.1 (good) / < 0.25 (acceptable), variance ratios 0.5–2, overlap plot, love plot, all before looking at outcomes. Pre-trend test is informative only for the 2019 and 2020 cohorts (2015–2018 not used in matching). Placebo treatment year for Pool C.
+6. **Reporting:** compare ATTs for main 2012–2024, main 2012–2021, + Pool B, + matched Pool C (DR), + matched Pool C (PSM).
+7. Light thresholds (> 1 nW) only as robustness for the main series, not for external pools.
+
+### Open
+- Road lighting: lit expressway interchanges add light without economic change (E04 cohort +79% above 2 nW in 2022). Robustness: mask a small radius around exits.
