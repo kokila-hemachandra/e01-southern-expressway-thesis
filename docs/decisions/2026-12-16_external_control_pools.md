@@ -52,3 +52,17 @@ All other divisions passing the rules, outside Pool B. Matching on 2012–2013 B
 
 ### Open
 - Road lighting: lit expressway interchanges add light without economic change (E04 cohort +79% above 2 nW in 2022). Robustness: mask a small radius around exits.
+
+---
+
+## Addendum 2 — 19 Dec 2026: Pool C replaced by a coastal lowland pool (decided by Kokila, 19 Dec)
+**Evidence:** notebook 02c Steps 9–10 (`02c_balance_before`, `02c_pscore_overlap`).
+- **Balance before matching** (42 treated vs Pool C within common support, 118): light and density SMD 0.6–1.2; geography very different: distance to coast −2.47, elevation −1.20, slope −0.79. Treated divisions are coastal lowland (7.8 km from the coast, 32 m); Pool C is inland (58 km, 390 m). Pool B is also inland (coast −3.12, elevation −1.85).
+- **Overlap:** logistic propensity score (standardised covariates, L2, C = 1). Shared range 0.27–0.82 holds only 10 of 118 Pool C divisions (Puttalam 9, Matara 1) and 16 of 42 treated. The 26 treated outside are the urban/coastal corridor divisions (Colombo, Kalutara, Galle, Matara; mostly 2011 and 2014 cohorts).
+- **Decision:**
+  1. Full Pool C is **not** used as a matched control group (extrapolation). It is reported descriptively (balance and overlap charts) as a transparent negative result.
+  2. External robustness uses a **coastal lowland pool**: Pool C divisions with mean elevation < 150 m and distance to coast < 30 km (21 candidates, 14 in Puttalam), after an **E03 distance check** (southern Puttalam lies 15–25 km from the E03 end at Katunayake) and with **Kalpitiya flagged** (Norochcholai/Lakvijaya coal power plant, a large lit site).
+  3. External estimates are restricted to **treated divisions within the overlap** (trimming as in Crump et al. 2009); the thesis reports which treated divisions are covered.
+  4. Pool B (14) stays, with the same overlap check.
+  5. Census 2012 is not added: HDX holds only a 2022 projection; GHS-POP 2010 covers population and density.
+- **Thesis framing:** almost no coastal lowland outside the corridor is free of expressway access, so external controls are limited to the Puttalam coastal belt and apply to the treated divisions with comparable controls. The internal comparison remains the main estimate, and is also the only one with real overlap.
