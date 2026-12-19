@@ -1,0 +1,8 @@
+corridor,pool_b_class,geom_source,carriageways,road_km,districts,out_15km,out_25km,out_35km
+CEP-1 Kadawatha–Mirigama,construction_started,OSM,2,36.6,Gampaha,1.0,0.81,0.42
+CEP-3 Pothuhera–Rambukkana,construction_started,OSM,2,12.4,"Kegalle, Kurunegala",1.0,1.0,1.0
+CEP-4 Kurunegala–Dambulla,planned_only,OSM,2,15.9,Kurunegala,1.0,1.0,1.0
+Ruwanpura I Kahathuduwa–Ingiriya,construction_started,approx (straight lines),1,19.2,"Colombo, Kalutara",0.12,0.0,0.0
+Ruwanpura II Ingiriya–Pelmadulla,planned_only,approx (straight lines),1,48.3,"Kalutara, Ratnapura",1.0,0.84,0.62
+E04 Mirigama–Kurunegala (opened 15 Jan 2022),opened_2022,OSM,2,40.9,"Gampaha, Kurunegala",1.0,1.0,1.0
+CEP-4 ext Galewela–Dambulla,planned_only,approx (straight lines),1,27.7,"Kurunegala, Matale",1.0,1.0,1.0
