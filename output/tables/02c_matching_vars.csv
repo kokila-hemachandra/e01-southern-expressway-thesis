@@ -1,0 +1,340 @@
+adm3_pcode,adm3_name,adm2_name,adm1_name,group,pool_d15,pool_d25,pool_d35,treat_R10_pw,cs_ok,ihs_ntl_1214,bright_1214,ln_pop2010,ln_density,dist_colombo_km,coastal,dist_coast_km,elev_mean,slope_mean,ntl_1214,pop2010,area_km2,coast_len_km
+LKA.001.001.001,Colombo,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,8.8863,33.4809,12.7779,9.6985,0.0,1,1.5822,8.9299,1.9339,3615.9399,354285.8029,21.7445,29.7396
+LKA.001.001.002,Kolonnawa,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,7.4684,7.4229,12.1034,8.848,4.7304,0,5.8761,10.831,2.5265,875.9027,180476.2567,25.9291,0.0
+LKA.001.001.003,Kaduwela,Colombo,Western,treated,main_sample,main_sample,main_sample,2011.0,1,8.0112,3.7126,12.4255,7.9626,12.2054,0,12.7992,18.6498,3.4402,1507.3285,249081.1053,86.7386,0.0
+LKA.001.001.004,Homagama,Colombo,Western,treated,main_sample,main_sample,main_sample,2011.0,1,7.6739,1.8806,12.3693,7.5792,20.3138,0,15.9701,23.7451,3.5957,1075.6934,235462.1637,120.3151,0.0
+LKA.001.001.005,Seethawaka,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,1,6.7993,0.6559,11.6297,6.6463,31.3976,0,31.5916,67.0771,7.9172,448.6244,112387.9364,145.9677,0.0
+LKA.001.001.006,Padukka,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,1,5.8853,0.3569,11.0775,6.4123,28.912,0,25.7737,75.3033,7.7227,179.8524,64698.403,106.1889,0.0
+LKA.001.001.007,Maharagama,Colombo,Western,treated,main_sample,main_sample,main_sample,2011.0,1,7.5138,5.0923,12.1902,8.558,12.464,0,8.2603,21.4759,3.2127,916.6102,196856.0093,37.7977,0.0
+LKA.001.001.008,Sri Jayawardanapura Kotte,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,7.306,9.1926,11.5704,8.7782,7.0418,0,4.9447,12.1839,2.3891,744.5992,105916.0901,16.3165,0.0
+LKA.001.001.009,Thimbirigasyaya,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,8.338,20.0952,12.4704,9.3647,5.101,1,2.3771,12.1918,1.9283,2089.9006,260506.4692,22.3237,6.3866
+LKA.001.001.010,Dehiwala,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,6.707,10.4889,11.452,9.3169,9.7413,1,1.6671,15.5577,2.2851,409.0689,94091.9764,8.4583,1.6662
+LKA.001.001.011,Ratmalana,Colombo,Western,excluded,excl_colombo,excl_colombo,excl_colombo,,0,7.0017,9.1539,11.5476,8.995,13.0371,1,1.3562,10.1717,1.4714,549.2319,103528.6705,12.8406,5.1279
+LKA.001.001.012,Moratuwa,Colombo,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.8428,5.0928,12.0902,9.1306,18.4292,1,1.4691,10.1748,1.7521,468.5374,178121.2426,19.2914,10.7484
+LKA.001.001.013,Kesbewa,Colombo,Western,treated,main_sample,main_sample,main_sample,2011.0,1,7.4888,3.1365,12.4013,8.2838,16.5183,0,6.2811,16.1107,2.8419,893.9102,243126.726,61.4103,0.0
+LKA.001.002.001,Negombo,Gampaha,Western,excluded,excl_exit_access,excl_exit_access,excl_exit_access,,1,7.4172,3.6499,11.8984,8.0328,30.1122,1,0.8893,6.0409,0.9915,832.1666,147024.1525,47.7313,19.7221
+LKA.001.002.002,Katana,Gampaha,Western,excluded,excl_exit_access,excl_exit_access,excl_exit_access,,1,8.5692,4.6363,12.3613,7.5706,26.3363,0,6.8351,13.3413,1.9319,2633.4123,233582.8274,120.3886,0.0
+LKA.001.002.003,Divulapitiya,Gampaha,Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,7.2891,0.7674,11.8697,6.5557,36.4656,0,17.6007,39.0538,3.3532,732.0974,142873.459,203.1593,0.0
+LKA.001.002.004,Mirigama,Gampaha,Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,7.0948,0.6766,12.0119,6.7712,40.6001,0,30.7493,68.8061,6.092,602.8548,164698.0811,188.801,0.0
+LKA.001.002.005,Minuwangoda,Gampaha,Western,poolB,poolB_construction,poolB_construction,excl_donut,,1,7.2729,1.16,12.0878,7.2041,25.5891,0,15.1138,27.2514,2.9085,720.3448,177687.5949,132.1221,0.0
+LKA.001.002.006,Wattala,Gampaha,Western,excluded,excl_exit_access,excl_donut,excl_donut,,0,8.155,6.3986,12.1376,8.0841,7.9193,1,2.4367,8.0785,1.6425,1740.4241,186763.7484,57.5999,15.465
+LKA.001.002.007,Ja Ela,Gampaha,Western,excluded,excl_exit_access,excl_exit_access,excl_donut,,1,7.7038,3.7701,12.238,8.1036,13.972,0,6.1552,16.2312,2.5997,1108.4191,206491.0601,62.4528,0.0
+LKA.001.002.008,Gampaha,Gampaha,Western,excluded,excl_exit_access,excl_exit_access,excl_donut,,1,7.5864,2.2709,12.1911,7.6713,19.6405,0,15.464,24.7768,3.0455,985.5832,197026.2864,91.8196,0.0
+LKA.001.002.009,Attanagalla,Gampaha,Western,poolB,poolB_construction,poolB_construction,excl_donut,,1,7.2444,0.9591,12.0871,7.0448,31.6442,0,27.4267,54.2492,5.0781,700.1318,177565.2894,154.8237,0.0
+LKA.001.002.010,Dompe,Gampaha,Western,excluded,poolC_candidate,excl_donut,excl_donut,,1,7.3818,0.9551,11.9035,6.7151,25.8602,0,25.2033,36.4603,4.9969,803.275,147776.8629,179.1769,0.0
+LKA.001.002.011,Mahara,Gampaha,Western,excluded,excl_exit_access,excl_donut,excl_donut,,1,7.6473,2.3072,12.2451,7.6834,15.0199,0,12.7301,34.5491,3.9571,1047.4858,207956.8177,95.7477,0.0
+LKA.001.002.012,Kelaniya,Gampaha,Western,excluded,excl_exit_access,excl_donut,excl_donut,,0,7.4267,8.157,11.8404,8.7521,5.3899,0,4.5318,10.2514,2.1775,840.1669,138744.9236,21.9401,0.0
+LKA.001.002.013,Biyagama,Gampaha,Western,excluded,excl_donut,excl_donut,excl_donut,,0,8.425,7.8613,12.1332,8.0222,12.2146,0,11.7769,21.4948,3.411,2279.7645,185943.655,61.0065,0.0
+LKA.001.003.001,Panadura,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.9126,2.3925,12.1422,8.3265,26.0106,1,2.1185,12.046,2.4314,502.4214,187633.5912,45.4099,8.1647
+LKA.001.003.002,Bandaragama,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.8141,1.6617,11.5529,7.5085,28.1263,0,7.3019,13.7217,3.0845,455.3012,104078.4574,57.0764,0.0
+LKA.001.003.003,Horana,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.8251,0.8802,11.621,6.9083,29.8471,0,16.8166,31.6149,4.7512,460.327,111415.873,111.3567,0.0
+LKA.001.003.004,Ingiriya,Kalutara,Western,excluded,poolB_planned,excl_donut,excl_donut,,1,6.2117,0.5653,10.8709,6.3203,37.6056,0,26.8981,67.125,8.7021,249.278,52621.2496,94.6885,0.0
+LKA.001.003.005,Bulathsinhala,Kalutara,Western,excluded,poolC_candidate,excl_donut,excl_donut,,1,4.6053,0.0502,11.0793,5.7274,46.6854,0,24.3845,68.5945,10.3179,49.9997,64817.3125,211.0179,0.0
+LKA.001.003.006,Madurawala,Kalutara,Western,main_never,main_sample,main_sample,main_sample,,1,5.4951,0.4257,10.3764,6.2462,40.0428,0,16.2942,32.5524,6.4402,121.7475,32094.406,62.1903,0.0
+LKA.001.003.007,Millaniya,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,5.7047,0.4014,10.8427,6.468,35.8192,0,10.9736,18.7343,4.7383,150.1339,51159.639,79.4161,0.0
+LKA.001.003.008,Kalutara,Kalutara,Western,main_never,main_sample,main_sample,main_sample,,1,6.9031,1.3901,11.9705,7.6451,39.4147,1,1.973,12.1281,3.0599,497.661,158015.9848,75.5888,12.6009
+LKA.001.003.009,Beruwala,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.5651,1.0318,12.0361,7.7398,53.5014,1,1.6281,14.5481,3.7662,354.9457,168731.7822,73.4273,15.6634
+LKA.001.003.010,Dodangoda,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.2514,0.4959,11.0387,6.3396,45.4794,0,7.8896,43.2073,7.5005,259.366,62237.5487,109.8482,0.0
+LKA.001.003.011,Matugama,Kalutara,Western,treated,main_sample,main_sample,main_sample,2011.0,1,6.3922,0.4615,11.3068,6.3733,56.2656,0,12.4192,39.962,7.4918,298.5782,81376.4474,138.8756,0.0
+LKA.001.003.012,Agalawatta,Kalutara,Western,excluded,excl_donut,excl_donut,excl_donut,,1,3.7085,0.047,10.569,6.0447,57.2903,0,20.7104,79.2084,10.4808,20.3833,38909.0248,92.2319,0.0
+LKA.001.003.013,Palindanuwara,Kalutara,Western,excluded,poolC_candidate,excl_donut,excl_donut,,1,3.8742,0.018,10.8217,5.1724,63.4753,0,29.9655,146.3848,12.2494,24.0624,50093.6798,284.0863,0.0
+LKA.001.003.014,Walallawita,Kalutara,Western,main_never,main_sample,main_sample,main_sample,,1,4.5474,0.047,10.9213,5.5664,68.7569,0,19.0761,79.9848,10.6522,47.1901,55340.6434,211.6315,0.0
+LKA.002.001.001,Tumpane,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.1474,0.0482,10.5348,6.6046,85.7929,0,75.7776,357.9934,12.7533,11.616,37599.7612,50.9167,0.0
+LKA.002.001.002,Poojapitiya,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.9228,0.0922,11.0018,6.9312,92.638,0,82.2249,559.557,12.7315,25.2621,59982.6368,58.5939,0.0
+LKA.002.001.003,Akurana,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.2259,0.2426,11.0742,7.6764,95.8955,0,86.5484,580.2384,12.551,34.2107,64487.6148,29.8994,0.0
+LKA.002.001.004,Pathadumbara,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.9261,0.2958,11.3549,7.4632,97.712,0,90.6121,544.5158,10.6279,68.9201,85381.5791,48.9935,0.0
+LKA.002.001.005,Panvila,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.498,0.0049,10.2499,5.7215,107.7862,0,99.3624,1087.8323,17.1699,2.1246,28279.6512,92.61,0.0
+LKA.002.001.006,Ududumbara,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.3449,0.004,10.0474,4.4215,118.9738,0,97.097,741.1848,19.2376,5.1681,23094.6264,277.502,0.0
+LKA.002.001.007,Minipe,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.3816,0.0338,10.9042,5.3857,129.5538,0,86.408,274.9226,11.4808,39.977,54403.4373,249.2644,0.0
+LKA.002.001.008,Medadumbara,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.9246,0.0284,11.0051,5.7646,109.1509,0,104.3967,784.3213,17.0109,25.3054,60181.22,188.7761,0.0
+LKA.002.001.009,Kundasale,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.139,0.6036,11.6993,7.3026,100.5245,0,95.4854,530.4978,8.6071,231.7942,120482.0045,81.1776,0.0
+LKA.002.001.010,Gangawata Korale,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.8515,1.676,12.0426,7.955,92.8418,0,87.8121,587.547,12.5036,472.6392,169845.7547,59.5966,0.0
+LKA.002.001.011,Harispattuwa,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.1632,0.3765,11.3957,7.4939,90.7405,0,83.5744,536.3212,9.6172,87.3579,88936.5862,49.491,0.0
+LKA.002.001.012,Hatharaliyadda,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.3822,0.0062,10.3268,6.1683,80.2128,0,71.164,313.0154,14.7769,1.8662,30541.23,63.9799,0.0
+LKA.002.001.013,Yatinuwara,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.315,0.3148,11.5975,7.3619,83.6183,0,77.9207,563.701,10.966,101.6819,108821.1411,69.1009,0.0
+LKA.002.001.014,Udunuwara,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.1618,0.266,11.6487,7.4172,83.4084,0,80.4446,547.7221,10.9873,87.2396,114544.9712,68.8252,0.0
+LKA.002.001.015,Doluwa,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.0192,0.0624,10.7008,6.1628,88.1229,0,86.5297,890.0756,14.8906,27.8207,44392.0635,93.507,0.0
+LKA.002.001.016,Pathahewaheta,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.4949,0.0415,10.988,6.5593,97.3765,0,94.9305,682.4322,14.5318,16.4586,59158.2539,83.8239,0.0
+LKA.002.001.017,Deltota,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.6187,0.0295,10.3679,6.4663,95.8277,0,94.2983,958.5793,14.9927,6.8225,31822.4976,49.4846,0.0
+LKA.002.001.018,Udapalatha,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.4175,0.2572,11.5114,6.9671,83.1197,0,81.6537,838.7696,13.5609,112.6578,99851.0295,94.1004,0.0
+LKA.002.001.019,Ganga Ihala Korale,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.3185,0.0827,10.9246,6.3586,76.1922,0,74.8337,792.0317,16.592,37.5317,55523.8909,96.1583,0.0
+LKA.002.001.020,Pasbagekorale,Kandy,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.4959,0.0781,11.0252,6.2249,74.4676,0,73.8216,939.1596,14.1141,44.8206,61404.9826,121.5485,0.0
+LKA.002.002.001,Galewela,Matale,Central,poolB,poolB_planned,poolB_planned,poolB_planned,,1,4.3562,0.0421,11.1658,5.8831,120.1846,0,85.5204,240.9677,5.3448,38.9736,70674.5034,196.9057,0.0
+LKA.002.002.002,Dambulla,Matale,Central,poolB,poolB_planned,poolB_planned,poolB_planned,,1,5.7971,0.0767,11.1776,5.0612,136.6799,0,84.1148,230.2092,5.7214,164.6712,71513.6731,453.2524,0.0
+LKA.002.002.003,Naula,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.9763,0.0196,10.3484,4.686,121.2067,0,96.2731,317.2331,11.8291,26.6497,31207.3141,287.8376,0.0
+LKA.002.002.004,Pallepola,Matale,Central,poolB,poolB_planned,poolB_planned,poolB_planned,,0,0.9997,0.003,10.2985,5.8811,111.8968,0,88.3219,411.988,9.8517,1.1748,29688.6126,82.8844,0.0
+LKA.002.002.005,Yatawatta,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,0.8092,0.0028,10.3655,6.1551,104.871,0,87.3589,524.2215,14.1245,0.9005,31744.1016,67.3782,0.0
+LKA.002.002.006,Matale,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.1525,0.2565,11.2777,7.0185,103.8315,0,89.6833,407.7428,10.8447,86.4322,79037.6924,70.7496,0.0
+LKA.002.002.007,Ambanganga,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,0.2131,0.0008,9.6682,5.6541,111.6879,0,96.176,588.0832,15.902,0.2147,15806.0993,55.3723,0.0
+LKA.002.002.008,Laggala,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.1536,0.0008,9.4278,3.5147,126.3289,0,88.1275,506.7943,14.653,1.427,12429.6808,369.8596,0.0
+LKA.002.002.009,Wilgamuwa,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.6652,0.0143,10.3362,4.6636,136.3254,0,77.4974,121.1154,5.0226,19.5183,30827.5859,290.7871,0.0
+LKA.002.002.010,Rattota,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.2489,0.0264,10.8172,6.1737,107.1172,0,94.4765,695.178,15.6536,12.8611,49869.1532,103.8979,0.0
+LKA.002.002.011,Ukuwela,Matale,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.8429,0.1687,11.102,6.7267,100.1683,0,89.1503,624.3423,14.537,63.416,66300.7657,79.4573,0.0
+LKA.002.003.001,Kothmale East,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.2889,0.055,11.0536,6.1121,90.0741,0,89.5052,1371.9607,16.2143,36.4358,63170.5335,139.9774,0.0
+LKA.002.003.002,Hanguranketa,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.1696,0.0517,10.9573,6.068,102.3557,0,101.0927,977.7767,16.1796,32.3361,57371.7645,132.855,0.0
+LKA.002.003.003,Nildandahinna,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.672,0.0088,10.6378,5.4949,115.2384,0,101.7854,782.9146,18.4757,7.1995,41679.1598,171.2054,0.0
+LKA.002.003.004,Nuwara Eliya,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.727,0.1469,11.4172,6.0144,100.0631,0,98.0147,1905.8826,12.5046,153.5284,90869.5013,222.0229,0.0
+LKA.002.003.005,Ambagamuwa Korale,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.2761,0.0566,10.7301,5.8206,69.211,0,68.9953,671.0668,19.0532,35.9719,45709.5052,135.5674,0.0
+LKA.002.003.006,Mathurata,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,1.962,0.0081,10.4507,5.92,103.4968,0,102.6736,1303.0934,19.6643,3.4863,34569.134,92.8229,0.0
+LKA.002.003.007,Kothmale West,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.9935,0.0668,10.5752,6.1118,81.6322,0,81.0142,987.987,15.3192,27.1142,39151.1152,86.7771,0.0
+LKA.002.003.008,Walapane,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.3874,0.0207,11.0585,6.0371,109.4351,0,106.2976,1106.1833,17.1723,14.7783,63480.5462,151.6187,0.0
+LKA.002.003.009,Thalawakele,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.7186,0.1239,11.7469,6.1844,89.244,0,86.8296,1518.7517,14.2456,152.2418,126356.379,260.4744,0.0
+LKA.002.003.010,Norwood,Nuwara Eliya,Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.2366,0.0566,12.0228,6.1615,82.811,0,77.5524,1432.5126,13.8641,94.0125,166506.6382,351.1855,0.0
+LKA.003.001.001,Bentota,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,5.7738,0.4788,10.806,6.5449,64.3841,1,3.6924,10.2181,3.3073,160.8786,49314.8232,70.8877,10.5681
+LKA.003.001.002,Balapitiya,Galle,Southern,main_never,main_sample,main_sample,main_sample,,1,5.9693,0.7641,11.1673,7.1747,74.9892,1,1.1741,12.1453,3.0523,195.6085,70779.7463,54.1977,14.1243
+LKA.003.001.003,Karandeniya,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,6.1744,0.5759,11.0483,6.5647,76.1313,0,7.3567,17.3745,3.7039,240.1505,62834.9711,88.5458,0.0
+LKA.003.001.004,Elpitiya,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,5.2322,0.1318,11.0757,6.0608,80.1138,0,15.6995,45.4032,8.305,93.6002,64579.7328,150.6277,0.0
+LKA.003.001.005,Niyagama,Galle,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,3.2871,0.0276,10.5245,5.8766,83.4582,0,22.6643,76.6868,9.5726,13.3638,37215.0498,104.3579,0.0
+LKA.003.001.006,Thawalama,Galle,Southern,excluded,poolC_candidate,excl_donut,excl_donut,,0,1.8555,0.0038,10.461,5.3038,89.5728,0,32.7402,141.4305,12.7726,3.1192,34927.6347,173.6754,0.0
+LKA.003.001.007,Neluwa,Galle,Southern,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,2.7319,0.0106,10.2453,5.2182,87.2967,0,39.7014,255.2313,14.2869,7.6483,28150.2679,152.4847,0.0
+LKA.003.001.008,Nagoda,Galle,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,2.7748,0.0097,10.8536,5.698,95.8408,0,19.2364,79.391,9.9444,7.9866,51722.4474,173.4051,0.0
+LKA.003.001.009,Baddegama,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,6.0686,0.6924,10.768,6.5682,95.5738,0,8.1036,19.0896,5.171,216.0417,47478.107,66.6737,0.0
+LKA.003.001.010,Welivitiya-Divitura,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,4.1621,0.1216,10.3116,6.2779,88.6948,0,10.8336,26.4826,6.5645,32.0965,30080.5565,56.4696,0.0
+LKA.003.001.011,Ambalangoda,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,5.221,0.3955,10.9997,7.1043,83.6375,1,4.1014,17.1601,3.3999,92.5535,59857.2528,49.1778,2.2883
+LKA.003.001.012,Gonapinuwala,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,3.9999,0.2274,10.0056,6.7713,91.496,0,4.4756,14.9835,3.3407,27.288,22150.6559,25.3896,0.0
+LKA.003.001.013,Hikkaduwa,Galle,Southern,main_never,main_sample,main_sample,main_sample,,1,5.0436,1.2111,10.2365,7.6714,94.8831,1,0.8561,14.4837,3.3497,77.5104,27904.596,13.0028,8.9351
+LKA.003.001.014,Galle 4 Gravets,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,6.4713,3.1375,11.5932,8.4942,106.2268,1,1.5809,14.1018,3.1649,323.1648,108362.595,22.1767,13.2071
+LKA.003.001.015,Bope-Poddala,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,5.5889,0.9905,10.8423,7.4886,103.4076,0,4.5969,18.3213,4.3357,133.716,51137.1463,28.6085,0.0
+LKA.003.001.016,Akmeemana,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,6.8459,1.4031,11.2177,6.9524,108.1751,0,4.4771,46.84,6.7124,470.0255,74439.4396,71.1885,0.0
+LKA.003.001.017,Yakkalamulla,Galle,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,3.1001,0.0216,10.6994,6.0111,107.5608,0,13.5666,75.9533,10.0291,11.0778,44327.0879,108.6657,0.0
+LKA.003.001.018,Imaduwa,Galle,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,5.0863,0.2952,10.7174,6.6509,115.2444,0,5.5736,36.8902,7.36,80.8914,45132.4728,58.3474,0.0
+LKA.003.001.019,Habaraduwa,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,6.1859,1.0608,11.0733,7.1858,116.117,1,0.8116,15.1423,3.5808,242.912,64426.8436,48.7857,20.9743
+LKA.003.001.020,Wanduramba,Galle,Southern,treated,main_sample,main_sample,main_sample,2011.0,1,3.6311,0.0865,10.2106,6.3781,100.4158,0,10.4746,42.7041,7.3513,18.8648,27189.1102,46.1782,0.0
+LKA.003.001.021,Madampagama,Galle,Southern,main_never,main_sample,main_sample,main_sample,,1,4.9803,0.68,10.4438,7.2926,86.7721,1,1.4195,11.1535,2.716,72.7586,34332.4815,23.364,11.071
+LKA.003.001.022,Rathgama,Galle,Southern,main_never,main_sample,main_sample,main_sample,,1,5.0316,0.6176,10.6467,7.3607,99.3156,1,1.6884,15.3395,3.3566,76.5853,42052.4517,26.7342,6.3001
+LKA.003.002.001,Pitabaddara,Matara,Southern,excluded,poolC_candidate,excl_donut,excl_donut,,1,2.8532,0.0135,10.8687,5.949,102.5168,0,29.8922,147.1463,11.637,8.643,52507.8415,136.9657,0.0
+LKA.003.002.002,Kotapola,Matara,Southern,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,3.8565,0.0281,11.0755,5.8884,101.8535,0,40.267,422.67,13.679,23.6394,64572.2451,178.9521,0.0
+LKA.003.002.003,Pasgoda,Matara,Southern,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,3.2569,0.0179,11.0038,5.9669,110.3084,0,34.5005,341.8369,12.4158,12.9649,60100.4681,153.9859,0.0
+LKA.003.002.004,Mulatiyana,Matara,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,3.1911,0.0213,10.8538,6.0632,119.3161,0,21.8392,122.7677,10.0266,12.137,51732.5408,120.3809,0.0
+LKA.003.002.005,Athuraliya,Matara,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,2.8089,0.0282,10.334,6.1902,115.6545,0,17.6453,50.0741,8.1945,8.2661,30761.25,63.0428,0.0
+LKA.003.002.006,Akuressa,Matara,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,3.1213,0.0161,10.9508,5.9399,112.6293,0,15.7231,97.7532,11.2005,11.3164,56997.7244,150.0384,0.0
+LKA.003.002.007,Welipitiya,Matara,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,4.8082,0.1902,10.8269,6.5886,121.8487,0,3.9186,35.0295,6.606,61.2541,50359.325,69.2939,0.0
+LKA.003.002.008,Malimbada,Matara,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,3.7803,0.1084,10.4412,6.6834,124.322,0,7.9614,23.2372,5.9571,21.9041,34242.2068,42.8535,0.0
+LKA.003.002.009,Kaburupitiya,Matara,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,3.3593,0.0517,10.6398,6.5815,124.0485,0,13.6089,34.345,6.1819,14.3673,41764.2642,57.877,0.0
+LKA.003.002.010,Hakmana,Matara,Southern,main_never,main_sample,main_sample,main_sample,,1,3.8494,0.1034,10.3718,6.4697,127.9359,0,14.8319,91.7751,7.5994,23.4706,31945.3843,49.5075,0.0
+LKA.003.002.011,Kirinda Puhulwella,Matara,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,1.2529,0.008,9.8997,6.1644,130.547,0,10.6904,77.7854,7.8387,1.6074,19924.0182,41.8985,0.0
+LKA.003.002.012,Thihagoda,Matara,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,3.8149,0.0911,10.4486,6.482,128.9195,0,7.2332,18.4581,4.56,22.6755,34494.3485,52.7996,0.0
+LKA.003.002.013,Weligama,Matara,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,5.904,0.9117,11.249,7.4982,125.8163,1,0.6122,16.1607,3.8691,183.2463,76804.2351,42.5552,20.4091
+LKA.003.002.014,Matara Four Gravets,Matara,Southern,treated,main_sample,main_sample,main_sample,2014.0,1,6.3625,1.0897,11.6701,7.6345,133.4021,1,1.3219,26.8009,4.2387,289.8546,117024.1369,56.578,9.3953
+LKA.003.002.015,Devinuwara,Matara,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,5.1121,0.469,10.7772,7.1343,137.123,1,1.6945,42.8507,5.8898,83.0097,47915.7465,38.2016,11.2866
+LKA.003.002.016,Dikwella,Matara,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,5.1151,0.3426,10.9089,6.9761,140.1081,1,1.5901,55.0379,5.9883,83.2586,54659.0191,51.0499,16.0235
+LKA.003.003.001,Sooriyawewa,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2019.0,1,4.5168,0.0502,10.6761,5.4102,144.4683,0,21.3842,56.6831,1.866,45.7642,43310.4303,193.6273,0.0
+LKA.003.003.002,Lunugamwehera,Hambantota,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,6.1829,0.1814,10.3317,4.6796,162.5538,0,15.9586,58.3204,1.72,242.204,30688.7331,284.8717,0.0
+LKA.003.003.003,Thissamaharama,Hambantota,Southern,excluded,poolC_candidate,excl_donut,excl_donut,,1,5.4459,0.0311,11.1287,4.4542,173.1611,1,8.5128,30.9905,1.9471,115.904,68097.5541,791.9451,66.4774
+LKA.003.003.004,Hambantota,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2019.0,1,7.3364,0.4759,10.9571,5.1174,162.2121,1,4.3799,25.9378,1.6621,767.5534,57360.9439,343.6691,37.6539
+LKA.003.003.005,Ambalantota,Hambantota,Southern,main_never,main_sample,main_sample,main_sample,,1,5.1662,0.0877,11.2069,5.8469,150.5036,1,6.2724,20.7481,1.9059,87.6202,73633.8419,212.7093,10.4652
+LKA.003.003.006,Angunakolapelessa,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2019.0,1,3.3962,0.0183,10.7837,5.6372,137.718,0,14.2698,54.3628,2.6209,14.9079,48225.9891,171.8204,0.0
+LKA.003.003.007,Weeraketiya,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,3.7867,0.0411,10.6538,5.9119,131.527,0,15.5957,73.3272,3.8724,22.0448,42354.5185,114.6599,0.0
+LKA.003.003.008,Katuwana,Hambantota,Southern,excluded,poolC_candidate,excl_donut,excl_donut,,1,3.3911,0.03,10.7449,6.0903,120.0543,0,27.2193,170.8396,7.7984,14.8319,46392.9323,105.0691,0.0
+LKA.003.003.009,Walasmulla,Hambantota,Southern,excluded,excl_donut,excl_donut,excl_donut,,1,2.772,0.0156,10.6851,5.9979,122.5959,0,22.0981,136.0587,7.4092,7.9639,43699.0193,108.5447,0.0
+LKA.003.003.010,Okewela,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,2.1512,0.021,9.8648,6.124,127.7051,0,16.4506,80.5803,7.1374,4.2396,19240.2414,42.1319,0.0
+LKA.003.003.011,Beliatta,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,4.5243,0.0957,10.9463,6.3147,137.4605,0,5.8768,54.8581,5.0248,46.1081,56741.9086,102.6787,0.0
+LKA.003.003.012,Tangalle,Hambantota,Southern,treated,main_sample,main_sample,main_sample,2020.0,1,5.5704,0.1828,11.1892,6.1613,143.6229,1,1.5926,19.5108,2.4953,131.271,72341.4964,152.6032,33.1514
+LKA.004.001.001,Islands North (Kayts),Jaffna,Northern,excluded,excl_no_pop,excl_no_pop,excl_no_pop,,1,2.2953,0.0317,0.0,-4.6052,332.3342,1,52.5125,5.1053,1.2566,4.9132,-908.671,32.5,43.7453
+LKA.004.001.002,Karainagar,Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.8816,0.2145,9.1302,5.9701,309.2825,1,1.569,7.9366,1.6238,24.2407,9229.5449,23.5725,24.9129
+LKA.004.001.003,Valikamam West (Chankanai),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.7839,0.2611,10.7938,6.9029,309.5935,1,3.0381,7.0245,1.3455,59.7826,48717.0044,48.9554,31.0674
+LKA.004.001.004,Valikamam South West (Sandilipay),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.3592,0.4661,10.9652,7.1016,309.4708,1,4.6066,8.6809,1.453,106.2733,57826.4164,47.6385,11.6118
+LKA.004.001.005,Valikamam North (Thllippalai),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7228,0.52,10.2847,6.163,313.5679,1,4.3247,11.6264,1.3142,152.8755,29282.5612,61.6655,16.6957
+LKA.004.001.006,Valikamam South (Uduvil),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7807,1.0061,10.9101,7.3726,309.4799,0,6.6645,10.306,1.3762,161.9858,54724.3344,34.3797,0.0
+LKA.004.001.007,Valikamam East (Kopay),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.8778,0.3466,11.1431,6.4542,309.4187,1,8.1554,6.1164,1.0986,178.5114,69088.2376,108.7393,4.1973
+LKA.004.001.008,Vadamaradchchi South-West (Karaveddy),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7566,0.3829,10.7308,6.2712,317.644,0,3.1037,5.6308,1.1491,158.1417,45743.5933,86.4525,0.0
+LKA.004.001.009,Vadamaradchchi East,Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.1424,0.0047,9.5289,4.2866,304.3572,1,0.1185,5.3166,1.0948,4.2013,13751.1629,189.1015,53.4717
+LKA.004.001.010,Vadamaradchi North (Point Pedro),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7733,0.8786,10.8098,7.1415,319.8397,1,1.8276,8.7733,1.4349,160.7898,49501.1882,39.1834,19.0324
+LKA.004.001.011,Thenmaradchi (Chavakachcheri),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.4311,0.1018,11.08,5.6151,303.9245,1,2.3453,6.8726,1.3064,114.1927,64859.0729,236.2417,92.3308
+LKA.004.001.012,Nallur,Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.0422,1.3752,11.0937,7.6092,303.5053,1,3.2064,8.9783,1.3107,210.4063,65753.4824,32.6052,25.5505
+LKA.004.001.013,Jaffna,Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7627,3.1198,10.9144,8.5233,300.8991,1,0.869,8.3628,1.3105,159.1095,54962.3401,10.926,12.1777
+LKA.004.001.014,Islands South (Velanai),Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,2.8337,0.0195,9.4812,4.9748,294.2873,1,0.5108,4.8363,1.2954,8.4751,13110.5895,90.5938,145.9745
+LKA.004.001.015,Delft,Jaffna,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,1.7918,0.0127,8.2883,4.4093,285.9689,1,0.4811,4.2263,1.1043,2.9168,3977.0794,48.3782,33.3767
+LKA.004.002.001,Mannar Town,Mannar,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.1156,0.0794,10.2525,4.8491,223.5237,1,9.5838,8.5842,1.0136,83.2961,28352.9922,222.1474,139.4107
+LKA.004.002.002,Manthai West,Mannar,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,1.5308,0.0008,9.7318,3.3103,228.4526,1,2.8577,19.4772,1.0946,2.2027,16845.4284,614.9285,39.9912
+LKA.004.002.003,Madhu,Mannar,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.7612,0.003,8.8701,2.5334,212.3906,0,29.8346,55.661,1.3588,7.878,7116.1787,564.9543,0.0
+LKA.004.002.004,Nanaddan,Mannar,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.0074,0.0145,9.8606,4.8683,210.4831,1,7.2468,11.2252,1.0053,10.093,19160.6511,147.2737,65.9091
+LKA.004.002.005,Musali,Mannar,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.9279,0.0116,8.9746,2.8364,200.306,1,1.8222,36.0327,1.1798,25.3909,7900.0389,463.2208,28.959
+LKA.004.003.001,Vavuniya North,Vavuniya,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,3.1215,0.0035,9.4811,2.9494,244.2259,0,33.4516,75.1096,1.6139,11.3176,13110.1734,686.6037,0.0
+LKA.004.003.002,Vavuniya South,Vavuniya,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.3654,0.0141,9.4472,4.0709,208.0756,0,57.6627,99.8675,1.5614,14.456,12672.3394,216.2175,0.0
+LKA.004.003.003,Vavuniya,Vavuniya,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.5536,0.1202,11.7267,5.3022,212.5284,0,55.2362,88.9792,1.4455,350.8685,123831.805,616.7613,0.0
+LKA.004.003.004,Vengalacheddikulam,Vavuniya,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.2773,0.0183,10.3089,4.2806,198.5978,0,39.7418,61.554,1.3628,36.0144,29999.3679,415.0362,0.0
+LKA.004.004.001,Thunukkai,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.3539,0.0034,9.401,3.6044,250.048,0,20.7743,38.9242,1.2365,5.2156,12100.307,329.1578,0.0
+LKA.004.004.002,Manthai East,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,1.4396,0.0009,9.0846,2.8987,242.4215,0,25.5265,51.7408,1.3421,1.991,8818.3405,485.852,0.0
+LKA.004.004.003,Puthukkudiyiruppu,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.688,0.0047,10.3684,4.58,278.5087,0,9.1624,34.5412,1.6156,7.3174,31836.2128,326.4728,0.0
+LKA.004.004.004,Oddusuddan,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.6652,0.0146,9.7647,3.1282,259.4792,0,25.3406,52.2955,1.5277,53.0879,17407.7094,762.4141,0.0
+LKA.004.004.005,Maritimepattu,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.853,0.0221,10.3723,3.9547,271.1564,1,3.9557,24.2925,1.5088,64.0603,31960.4194,612.5014,66.253
+LKA.004.004.006,Welioya,Mullaitivu,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,1.9518,0.0044,8.936,3.8343,246.8806,0,17.6508,27.8396,1.3148,3.4498,7600.6579,164.3046,0.0
+LKA.004.005.001,Pachchilaipalli,Kilinochchi,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.496,0.0072,9.0515,3.8811,297.8698,1,3.5606,7.363,1.1538,6.026,8531.2577,175.9917,24.6572
+LKA.004.005.002,Kandavalai,Kilinochchi,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.3709,0.0041,10.3307,4.7169,281.4845,1,12.1496,9.2705,0.9525,5.3068,30660.2881,274.2016,22.1867
+LKA.004.005.003,Karachchi,Kilinochchi,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.6458,0.0751,11.0764,5.0965,273.1837,1,11.6983,21.2828,1.1899,141.5439,64627.9164,395.4067,37.6792
+LKA.004.005.004,Poonakary,Kilinochchi,Northern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,1.7408,0.0012,10.0274,3.8682,267.8397,1,7.9938,9.467,1.1868,2.7631,22639.229,473.0653,223.6244
+LKA.005.001.001,Koralai Pattu North,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,3.7081,0.008,10.0351,3.7418,213.7645,1,3.668,15.9608,1.3632,20.3766,22813.0431,540.9108,45.9737
+LKA.005.001.002,Koralai Pattu Central,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.1397,1.9394,9.9874,7.8354,212.4215,0,3.6308,10.5823,1.3851,85.3324,21750.6773,8.6021,0.0
+LKA.005.001.003,Koralai Pattu West,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.8442,0.5879,10.1205,6.9463,211.4194,0,4.6685,8.7168,1.2904,63.4949,24848.2389,23.9097,0.0
+LKA.005.001.004,Koralai Pattu,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7501,1.0269,10.1066,6.6027,213.0537,1,2.7857,8.1506,1.3822,157.1099,24505.0992,33.2456,12.4775
+LKA.005.001.005,Koralai Pattu South,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.4678,0.0153,10.1216,3.7185,208.0467,1,5.9689,37.3078,1.862,43.5754,24874.7653,603.7339,3.8297
+LKA.005.001.006,Eravur Pattu,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.0411,0.072,11.4336,5.0107,210.7943,1,5.8576,36.8367,2.4075,210.1678,92373.1374,615.7646,12.1357
+LKA.005.001.007,Manmunai North,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.7636,1.3786,11.3588,7.1583,219.7661,1,1.6493,4.8616,1.1067,432.8876,85714.8704,66.72,14.4187
+LKA.005.001.008,Manmunai West,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.34,0.0263,10.2219,4.4917,209.9924,0,11.4319,23.2596,1.5009,38.347,27498.8662,308.0293,0.0
+LKA.005.001.009,Kattankudy,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.9365,2.7855,10.5069,8.7959,221.3156,1,1.1255,6.0542,0.8274,69.6376,36566.69,5.5343,2.3163
+LKA.005.001.010,Manmunai Pattu,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.3985,0.7225,10.3967,6.9135,221.5377,1,1.6201,5.8437,1.0251,110.5398,32749.7791,32.5624,9.578
+LKA.005.001.011,Manmunai South West,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.3918,0.0557,10.142,5.0953,215.758,0,7.8959,28.3722,1.7083,40.3881,25387.8003,155.505,0.0
+LKA.005.001.012,Porativu Pattu,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.2698,0.121,10.4921,5.3602,214.5747,0,8.8622,15.0759,1.3697,97.1853,36030.5332,169.3371,0.0
+LKA.005.001.013,Manmunai South & Eruvil Pattu,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.7331,0.5873,11.0168,6.9986,221.807,1,1.5476,5.6439,1.2633,154.4647,60885.9188,55.5972,16.6012
+LKA.005.001.014,Eravur Town,Batticaloa,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.9266,2.3053,9.314,8.3317,213.2871,0,3.6075,6.9285,0.8956,25.358,11091.7182,2.6704,0.0
+LKA.005.002.001,Dehiattakandiya,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.3151,0.0211,11.0739,5.1493,155.0502,0,58.669,100.217,2.5242,37.404,64467.2813,374.1189,0.0
+LKA.005.002.002,Padiyathalawa,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.0677,0.0021,9.8323,3.8708,161.5816,0,59.9222,145.0887,6.076,3.8899,18625.9126,388.183,0.0
+LKA.005.002.003,Mahaoya,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,3.095,0.0034,9.9349,3.4123,177.5166,0,42.3983,92.829,4.6317,11.021,20637.945,680.3553,0.0
+LKA.005.002.004,Uhana,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.4725,0.047,10.9947,4.7114,202.5269,0,20.1648,88.8712,5.3875,119.0233,59556.9501,535.5617,0.0
+LKA.005.002.005,Ampara,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.646,0.2158,10.7043,5.7661,198.5989,0,25.5551,64.4083,2.9928,141.5787,44548.8152,139.5216,0.0
+LKA.005.002.006,Navithanveli,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.7569,0.1492,9.9182,5.5033,215.5273,0,7.1648,10.4414,1.2874,58.1856,20295.8318,82.6743,0.0
+LKA.005.002.007,Sammanthurai,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.0351,0.4057,10.9887,6.2981,217.563,0,6.602,14.3598,1.305,208.9217,59203.2056,108.9246,0.0
+LKA.005.002.008,Kalmunai,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.1868,2.4074,11.1822,8.1332,222.4146,1,0.7551,5.7437,1.2525,243.149,71840.2528,21.0935,7.1132
+LKA.005.002.009,Sainthamaruthu,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.5095,2.8397,10.4309,9.2218,223.1608,1,0.7535,5.8196,1.105,45.4345,33892.3382,3.3507,1.3868
+LKA.005.002.010,Karaitivu,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.7057,1.1518,9.5185,7.2016,222.9807,1,1.1147,5.6885,1.3818,55.2841,13608.706,10.1437,3.0252
+LKA.005.002.011,Nintavur,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.464,0.7025,10.1935,6.6115,223.8771,1,0.6253,6.2685,1.2911,118.0139,26730.1014,35.9468,7.4389
+LKA.005.002.012,Addalaichenai,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.9096,0.5326,10.7409,6.4316,221.4428,1,1.9566,12.4062,1.378,184.2851,46208.8741,74.3871,7.8032
+LKA.005.002.013,Irakkamam,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.2055,0.1051,9.4837,5.2756,206.8782,0,16.0969,26.9887,1.7481,33.5194,13144.1117,67.2314,0.0
+LKA.005.002.014,Akkaraipattu,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.5758,0.5196,10.4294,6.4462,220.7061,1,1.7977,13.4731,1.2119,131.9804,33839.2265,53.6864,2.9063
+LKA.005.002.015,Alayadivembu,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.051,0.2373,10.1151,5.8708,219.887,1,2.3193,8.4631,1.137,78.0881,24714.3821,69.7092,2.7281
+LKA.005.002.016,Damana,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.6877,0.0086,10.6024,4.4089,196.9774,0,25.0326,75.5191,3.8103,19.9634,40232.9885,489.5576,0.0
+LKA.005.002.017,Tirukkovil,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.8028,0.059,10.174,4.7871,219.4293,1,1.2332,23.2836,1.9959,60.9195,26212.8095,218.5213,17.6503
+LKA.005.002.018,Pottuvil,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.3242,0.07,10.4261,4.6915,217.1063,1,1.5552,26.1501,1.8518,102.6167,33727.5414,309.3901,28.3451
+LKA.005.002.019,Lahugala,Ampara,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,3.1976,0.0032,9.1046,2.401,208.4417,1,8.0787,38.3871,2.001,12.217,8996.165,815.2832,40.0581
+LKA.005.003.001,Padavi Sri Pura,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,2.0559,0.0073,9.4283,4.6981,243.5773,0,15.5863,23.2589,1.469,3.843,12434.8733,113.3083,0.0
+LKA.005.003.002,Kuchchaweli,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.6428,0.0666,10.4208,4.3187,246.3672,1,1.1202,13.0798,1.5375,141.1204,33549.5921,446.8045,50.601
+LKA.005.003.003,Gomarankadawala,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,0,1.7367,0.0019,8.8655,3.1377,229.1991,0,19.7214,40.7288,2.0675,2.7511,7083.1158,307.2817,0.0
+LKA.005.003.004,Morawewa,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,3.3674,0.0109,8.9837,3.3557,223.094,0,20.1163,55.5565,2.7303,14.4844,7971.7783,278.0969,0.0
+LKA.005.003.005,Town & Gravets,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,6.5925,0.5932,11.4862,6.6223,234.0514,1,0.4802,24.1825,3.6407,364.7904,97365.7883,129.5319,74.6848
+LKA.005.003.006,Thambalagamuwa,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.4562,0.0333,10.2453,4.6317,214.1507,1,6.647,65.3562,4.2693,43.0743,28148.6454,274.1224,5.2676
+LKA.005.003.007,Kantale,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.7069,0.0284,10.8288,4.8062,202.8993,0,17.5833,44.8483,2.2851,55.3487,50453.1171,412.6636,0.0
+LKA.005.003.008,Kinniya,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.0062,0.1047,11.0647,6.0441,223.571,1,1.7368,10.7518,1.6423,74.667,63878.6078,151.5012,15.2026
+LKA.005.003.009,Muthur,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,5.4744,0.1295,10.9364,5.6684,226.3442,1,3.9594,10.2119,1.8905,119.2513,56186.343,194.0362,31.2666
+LKA.005.003.010,Seruvila,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,4.5886,0.0355,9.5658,3.8846,219.9566,0,10.7921,18.8001,1.4789,49.1742,14268.1368,293.2899,0.0
+LKA.005.003.011,Verugal,Trincomalee,Eastern,excluded,excl_north_east,excl_north_east,excl_north_east,,1,2.5056,0.0141,9.2114,4.7059,224.3433,1,1.8715,8.9369,1.3563,6.0848,10010.1776,90.5118,17.0474
+LKA.006.001.001,Giribawa,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,0.853,0.001,10.367,5.0423,134.265,0,37.45,78.9663,1.9808,0.9602,31793.9312,205.3546,0.0
+LKA.006.001.002,Galgamuwa,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.3672,0.0305,10.9249,5.3148,127.4632,0,48.3364,90.9254,1.6641,39.4033,55541.9666,273.1738,0.0
+LKA.006.001.003,Ehetuwewa,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.7983,0.0101,10.1463,5.0017,124.4562,0,57.0416,119.2997,2.7304,8.1775,25496.1669,171.4954,0.0
+LKA.006.001.004,Ambanpola,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.825,0.0125,10.0575,5.1135,113.4587,0,45.5185,87.4961,1.6577,8.4011,23329.1063,140.3201,0.0
+LKA.006.001.005,Kotawehera,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.39,0.0021,9.9685,4.7238,104.0946,0,35.4706,77.084,1.7375,1.8828,21342.9899,189.5503,0.0
+LKA.006.001.006,Rasnayakapura,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.8171,0.0051,9.9875,5.1627,92.6804,0,26.762,50.4044,1.8221,2.9958,21753.0778,124.5633,0.0
+LKA.006.001.007,Nikaweratiya,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.0627,0.0402,10.6158,5.5965,94.7899,0,37.8378,60.875,1.884,29.0562,40773.3431,151.3079,0.0
+LKA.006.001.008,Maho,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.6913,0.0444,10.9632,5.3973,105.8195,0,54.5888,98.0036,2.016,54.4936,57709.8701,261.3661,0.0
+LKA.006.001.009,Polpitigama,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,3.2298,0.0064,11.2332,5.2036,111.4191,0,69.643,153.1256,4.1397,12.6173,75602.2571,415.5769,0.0
+LKA.006.001.010,Ibbagamuwa,Kurunegala,North Western,poolB,poolB_planned,poolB_planned,poolB_planned,,1,5.1024,0.0799,11.3649,5.9844,98.4961,0,73.9074,162.8667,5.6869,82.2018,86236.8961,217.1315,0.0
+LKA.006.001.011,Ganewatta,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.2153,0.0175,10.6297,5.6174,96.4935,0,63.3521,112.5211,3.5783,12.4352,41344.0416,150.2407,0.0
+LKA.006.001.012,Wariyapola,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.2849,0.1034,11.0169,5.7088,88.685,0,48.0395,81.5552,2.4009,98.6677,60896.6413,201.9727,0.0
+LKA.006.001.013,Kobeigane,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.366,0.0641,10.5053,5.6357,85.5809,0,34.644,53.1141,1.9035,39.3577,36510.1989,130.276,0.0
+LKA.006.001.014,Bingiriya,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.5687,0.1429,11.0287,5.7628,73.3717,0,19.1768,33.8961,1.9769,131.0395,61616.6922,193.6194,0.0
+LKA.006.001.015,Panduwasnuwara West,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.6883,0.064,11.1444,5.9461,75.9921,0,31.8616,48.4995,2.1068,54.3269,69175.9463,180.9643,0.0
+LKA.006.001.016,Panduwasnuwara East,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.4913,0.0124,10.306,5.6762,74.3362,0,39.1299,63.9788,3.2555,5.9968,29911.8192,102.494,0.0
+LKA.006.001.017,Bamunakotuwa,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.932,0.0485,10.4205,5.7153,79.2538,0,50.8073,92.5611,3.269,25.4939,33541.6757,110.5246,0.0
+LKA.006.001.018,Maspotha,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,4.8021,0.1964,10.3587,6.1638,83.2559,0,58.6298,115.4549,4.8238,60.8804,31530.6771,66.3495,0.0
+LKA.006.001.019,Kurunegala,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,6.3782,0.6429,11.3827,6.8009,80.7899,0,60.1799,129.4508,4.8156,294.4374,87793.9732,97.6935,0.0
+LKA.006.001.020,Mallawapitiya,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,5.3477,0.2816,10.858,6.4854,82.1804,0,63.6615,182.1285,7.5428,105.0553,51945.5213,79.2419,0.0
+LKA.006.001.021,Mawathagama,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,5.5514,0.2491,11.054,6.368,83.8096,0,69.1216,206.2107,8.7632,128.7992,63195.0035,108.4161,0.0
+LKA.006.001.022,Rideegama,Kurunegala,North Western,poolB,poolB_planned,poolB_planned,poolB_planned,,1,3.747,0.0199,11.4028,5.9862,95.1876,0,77.813,267.6724,11.4262,21.1842,89569.8952,225.1165,0.0
+LKA.006.001.023,Weerabugedara,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,3.5212,0.0395,10.4498,5.93,73.1419,0,51.2507,104.0614,3.6021,16.8973,34537.6904,91.8197,0.0
+LKA.006.001.024,Kuliyapitiya East,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.294,0.0677,10.9174,6.1832,67.3806,0,39.831,74.8394,2.9298,36.6219,55128.2436,113.7708,0.0
+LKA.006.001.025,Kuliyapitiya West,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.8079,0.2137,11.2703,6.1615,61.5033,0,26.9809,46.4557,2.4585,166.4623,78459.2294,165.4846,0.0
+LKA.006.001.026,Udubaddawa,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.9065,0.3246,10.8868,6.1001,59.8392,0,16.0528,30.6649,2.2413,183.6994,53465.1891,119.9077,0.0
+LKA.006.001.027,Pannala,Kurunegala,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.7799,0.3313,11.7321,6.0894,48.8474,0,22.3123,45.614,3.068,439.9699,124505.4315,282.2201,0.0
+LKA.006.001.028,Narammala,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,5.1901,0.1753,10.934,6.247,61.7415,0,40.6361,75.9762,4.3887,89.7428,56048.1166,108.524,0.0
+LKA.006.001.029,Alawwa,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,4.5952,0.0801,11.1025,6.2331,56.7747,0,41.9557,95.1585,7.5275,49.5002,66335.4907,130.2411,0.0
+LKA.006.001.030,Polgahawela,Kurunegala,North Western,E04_cohort,poolB_E04_2022,poolB_E04_2022,poolB_E04_2022,,1,5.2828,0.2154,11.1003,6.5301,67.7474,0,52.8978,122.624,6.178,98.4584,66190.0418,96.5581,0.0
+LKA.006.002.001,Kalpitiya,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.8648,0.6261,11.0632,5.972,122.7166,1,1.5366,6.6121,1.3569,478.9698,63777.8026,162.5733,229.7756
+LKA.006.002.002,Vanathavilluwa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.5965,0.0143,9.7782,3.1751,137.8807,1,3.6203,33.2708,1.5298,49.5652,17644.5951,737.3694,78.1533
+LKA.006.002.003,Karuwalagaswewa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,3.1148,0.0047,10.0886,3.8745,131.0596,0,21.0924,48.4027,1.6421,11.2427,24067.2261,499.756,0.0
+LKA.006.002.004,Nawagattegama,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.2328,0.0019,9.5941,4.4495,118.2341,0,28.5654,60.6187,1.667,1.5697,14678.1154,171.4965,0.0
+LKA.006.002.005,Puttalam,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,7.1048,0.7426,11.3023,6.1438,119.0366,1,1.0173,23.8237,1.5531,608.9169,81010.4979,173.9141,25.328
+LKA.006.002.006,Mundel,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.4719,0.2788,11.0521,5.5449,100.812,1,4.894,10.4092,1.3956,323.3517,63078.1413,246.456,23.4748
+LKA.006.002.007,Mahakumbukkadawala,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.6708,0.0083,9.9057,4.6851,100.5276,0,15.5766,39.2007,1.6403,7.1913,20045.1196,185.0587,0.0
+LKA.006.002.008,Anamaduwa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.0711,0.0248,10.5224,5.0065,106.5315,0,21.8358,54.0827,1.6866,29.3022,37139.6942,248.6335,0.0
+LKA.006.002.009,Pallama,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.8259,0.0405,10.1317,5.3341,86.966,0,15.4162,35.5229,1.7962,22.9252,25126.7226,121.2131,0.0
+LKA.006.002.010,Arachchikattuwa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.8782,0.2372,10.6362,5.5705,80.1439,1,5.2578,15.083,1.6892,178.5857,41614.4799,158.4959,14.7829
+LKA.006.002.011,Chilaw,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.7472,0.9656,11.0711,6.5396,70.0696,1,3.6816,12.0943,1.593,425.8348,64286.9707,92.8948,9.4754
+LKA.006.002.012,Madampe,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.5573,0.8096,10.8002,6.2672,62.4167,0,7.1624,20.9736,1.8938,352.1893,49031.7973,93.0411,0.0
+LKA.006.002.013,Mahawewa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.5611,1.0247,10.8761,6.5834,55.9443,1,2.962,15.1297,1.8603,353.5071,52898.4702,73.1625,12.7832
+LKA.006.002.014,Nattandiya,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.6383,1.0322,11.0612,6.7069,49.4204,1,4.8181,18.0065,2.0412,381.8995,63651.8714,77.8133,5.932
+LKA.006.002.015,Wennappuwa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.5552,1.784,11.1896,7.4701,41.9809,1,2.2835,14.6341,2.0859,351.4473,72377.2806,41.2476,9.4515
+LKA.006.002.016,Dankotuwa,Puttalam,North Western,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.6239,1.0486,11.0546,6.7149,41.3138,0,7.3678,23.8883,2.7233,376.4538,63231.8688,76.6815,0.0
+LKA.007.001.001,Padaviya,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.7103,0.0064,10.051,4.5408,235.6925,0,22.8287,48.759,1.6109,7.4838,23180.0595,247.2111,0.0
+LKA.007.001.002,Kebithigollewa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.4945,0.0021,10.0454,3.6261,212.9316,0,41.5327,93.5466,2.1348,6.0165,23049.378,613.5678,0.0
+LKA.007.001.003,Medawachchiya,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.555,0.0205,10.7587,4.5661,193.2898,0,60.5905,101.3547,1.621,47.5492,47037.3678,489.1163,0.0
+LKA.007.001.004,Mahawilachchiya,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.2315,0.0016,10.0206,3.5959,175.6257,0,33.4318,65.4006,1.4015,4.603,22484.0836,616.894,0.0
+LKA.007.001.005,Nuwaragam Palatha Central,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.6825,0.2105,11.0512,5.057,168.1329,0,54.1421,82.2265,1.3512,399.1443,63022.4735,401.1082,0.0
+LKA.007.001.006,Rambewa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.3294,0.0097,10.5038,4.78,184.1149,0,64.271,101.8414,1.3772,13.9425,36452.3385,306.0595,0.0
+LKA.007.001.007,Kahatagasdigiliya,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.5016,0.0035,10.6018,4.6878,187.4523,0,47.2076,114.5969,1.7341,6.0601,40206.5876,370.1834,0.0
+LKA.007.001.008,Horowpathana,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.839,0.0022,10.4843,3.7595,207.8662,0,33.8058,95.1159,2.7267,8.5198,35748.0356,832.8004,0.0
+LKA.007.001.009,Galenbidunuwewa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.7583,0.002,10.7631,5.0846,174.5923,0,50.6927,133.2722,1.7612,2.8153,47243.9115,292.4917,0.0
+LKA.007.001.010,Mihinthale,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.0829,0.0741,10.4205,4.985,171.8254,0,68.7097,112.8832,1.7126,80.6153,33540.9314,229.4064,0.0
+LKA.007.001.011,Nuwaragam Palatha East,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.4605,0.7383,11.1736,6.6515,162.8855,0,61.4609,99.2721,1.2399,319.689,71223.4862,92.0287,0.0
+LKA.007.001.012,Nachchaduwa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.0977,0.0582,10.1383,5.4376,157.709,0,62.9267,104.8765,1.2966,30.0916,25292.8465,110.0178,0.0
+LKA.007.001.013,Nochchiyagama,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,4.138,0.0079,10.7995,4.0682,150.1915,0,42.3093,75.8723,1.566,31.3299,48994.5667,838.2475,0.0
+LKA.007.001.014,Rajanganaya,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.7434,0.0153,10.4565,5.7946,141.4871,0,38.0848,59.5348,1.4446,7.7378,34768.1219,105.8355,0.0
+LKA.007.001.015,Thambuththegama,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.8967,0.0461,10.6639,5.9336,142.2249,0,52.9314,92.2386,1.5071,24.6101,42784.6163,113.3297,0.0
+LKA.007.001.016,Thalawa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.137,0.0289,10.9775,5.545,147.0513,0,60.3593,108.9879,1.5004,31.2992,58543.7393,228.7165,0.0
+LKA.007.001.017,Thirappane,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.241,0.01,10.1991,4.5921,158.9025,0,69.8536,129.3525,1.9145,12.7595,26877.6485,272.3219,0.0
+LKA.007.001.018,Kekirawa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.8858,0.0404,10.9687,5.1202,145.2578,0,76.6393,161.7208,2.9715,66.1916,58026.5106,346.6865,0.0
+LKA.007.001.019,Palugaswewa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.4987,0.0169,9.7208,4.3949,155.6548,0,65.0002,172.2543,1.995,16.5204,16660.6469,205.5841,0.0
+LKA.007.001.020,Ipalogama,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.3662,0.0588,10.5715,5.6182,143.3579,0,74.8726,129.6549,1.8266,39.365,39007.7615,141.6464,0.0
+LKA.007.001.021,Galnewa,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.5861,0.0101,10.4554,5.5242,136.4664,0,68.2785,125.6297,1.516,6.601,34732.7161,138.5567,0.0
+LKA.007.001.022,Palagala,Anuradhapura,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.7762,0.0075,10.4753,5.0573,131.3985,0,80.285,169.1804,2.839,7.9982,35429.163,225.4368,0.0
+LKA.007.002.001,Higurakgoda,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.5639,0.0392,11.0771,4.5188,169.2082,0,54.1174,121.2872,3.532,130.4166,64675.6059,705.1082,0.0
+LKA.007.002.002,Medirigiriya,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,3.5157,0.0062,11.1127,4.7615,182.5883,0,40.4586,49.6279,1.7289,16.8049,67014.7614,573.1684,0.0
+LKA.007.002.003,Lankapura,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.9233,0.027,10.4883,5.2029,179.0981,0,43.0758,35.7713,1.5989,25.2744,35894.4032,197.4383,0.0
+LKA.007.002.004,Welikanda,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.2688,0.0132,10.4873,4.1343,187.8707,0,28.539,36.738,1.5101,35.7107,35858.3611,574.2591,0.0
+LKA.007.002.005,Dimbulagala,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.5153,0.0165,11.2269,4.8539,167.5425,0,46.9134,70.141,2.4508,45.6984,75127.6604,585.8113,0.0
+LKA.007.002.006,Thamankaduwa,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.9066,0.0834,11.3319,5.1847,168.215,0,50.9109,69.4704,2.3576,183.7321,83437.2614,467.367,0.0
+LKA.007.002.007,Elahera,Polonnaruwa,North Central,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.1185,0.0177,10.7082,4.8055,145.73,0,72.7796,145.5024,4.8965,30.7255,44720.1792,366.0217,0.0
+LKA.008.001.001,Mahiyanganaya,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.3551,0.0372,11.2306,4.8307,137.5194,0,78.1159,125.1013,3.694,105.8454,75400.9741,601.7846,0.0
+LKA.008.001.002,Rideemaliyadda,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,3.495,0.008,10.8324,4.7523,141.5023,0,81.2257,220.5476,6.9699,16.4606,50637.5389,437.0806,0.0
+LKA.008.001.003,Meegahakiula,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.3375,0.0035,9.9462,5.2567,135.5555,0,85.7487,551.0849,16.3468,1.7735,20872.928,108.7993,0.0
+LKA.008.001.004,Kandeketiya,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.4284,0.008,10.1115,5.0962,126.4249,0,94.7881,400.6489,15.0572,5.6261,24624.0825,150.6982,0.0
+LKA.008.001.005,Soranathota,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.2486,0.0042,10.0101,5.622,130.9157,0,88.925,750.3369,19.5723,1.5992,22249.2272,80.4836,0.0
+LKA.008.001.006,Passara,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,2.4064,0.0086,10.7971,5.895,141.757,0,75.1462,917.6277,20.0286,5.5018,48880.1951,134.5751,0.0
+LKA.008.001.007,Lunugala,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.9352,0.005,10.3786,5.4159,146.0027,0,74.1033,832.1316,17.9719,3.3904,32165.0613,142.9871,0.0
+LKA.008.001.008,Badulla,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.1709,0.3861,11.2674,7.3788,133.2495,0,84.938,929.3989,15.1977,88.0374,78226.506,48.842,0.0
+LKA.008.001.009,Hali-Ela,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.7898,0.0276,11.4143,6.2784,127.9814,0,84.2479,1018.425,16.5382,22.1122,90605.3578,170.0191,0.0
+LKA.008.001.010,Uvaparanagama,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.1688,0.0183,11.2758,6.351,115.0537,0,93.01,1079.9398,15.6095,11.8687,78892.0851,137.6659,0.0
+LKA.008.001.011,Welimada,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.19,0.0984,11.5493,6.2817,113.6579,0,85.3912,1401.85,14.2924,89.7309,103709.3497,193.9623,0.0
+LKA.008.001.012,Bandarawela,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.6891,0.1595,11.1134,6.8524,125.6096,0,76.9293,1269.5569,15.5093,54.3731,67065.1134,70.884,0.0
+LKA.008.001.013,Ella,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.785,0.0427,10.7228,6.026,131.8816,0,76.2414,1006.8385,18.7481,22.0076,45379.4405,109.5949,0.0
+LKA.008.001.014,Haputale,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.9249,0.2125,10.8608,6.6264,122.2084,0,74.6213,1364.3173,15.8079,68.8342,52095.5803,69.0242,0.0
+LKA.008.001.015,Haldummulla,Badulla,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,1.9616,0.0018,10.5726,4.5441,122.6795,0,69.8908,566.6092,14.1387,3.485,39050.6799,415.1035,0.0
+LKA.008.002.001,Bibile,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.8941,0.0041,10.6066,4.4624,152.2364,0,69.5274,287.6062,8.6326,9.0057,40398.8849,466.0089,0.0
+LKA.008.002.002,Madulla,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.8725,0.0025,10.3697,3.7492,170.7169,0,49.4521,182.9715,7.9024,8.8124,31877.5584,750.2803,0.0
+LKA.008.002.003,Medagama,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.4548,0.0051,10.4964,5.0144,156.1471,0,64.4464,292.1885,8.7309,5.7792,36184.7543,240.3272,0.0
+LKA.008.002.004,Siyambalanduwa,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.8937,0.0018,10.9037,3.9378,182.4955,0,35.2892,109.8915,4.4964,9.0021,54378.7463,1059.9264,0.0
+LKA.008.002.005,Monaragala,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.5719,0.0354,10.8021,5.1305,163.5301,0,51.4776,225.0576,8.0497,48.3582,49122.8919,290.4984,0.0
+LKA.008.002.006,Badalkumbura,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,2.4457,0.0051,10.6068,5.1385,150.2757,0,64.7224,415.8145,11.5528,5.7257,40409.0192,237.0569,0.0
+LKA.008.002.007,Wellawaya,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.7374,0.0211,10.9914,4.6373,141.6757,0,54.473,177.274,4.6701,57.0668,59361.8831,574.8569,0.0
+LKA.008.002.008,Buttala,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.8732,0.0196,10.896,4.331,154.8042,0,50.567,134.7433,3.0678,65.3637,53959.3777,709.7888,0.0
+LKA.008.002.009,Katharagama,Monaragala,Uva,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,5.5721,0.0457,9.8427,3.4309,170.8716,0,18.9867,69.696,2.0994,131.4911,18821.3596,609.0396,0.0
+LKA.008.002.010,Thanamalwila,Monaragala,Uva,excluded,poolC_candidate,excl_donut,excl_donut,,0,2.7353,0.0026,10.1712,3.7169,136.7516,0,41.6933,113.2578,2.467,7.675,26140.6063,635.4357,0.0
+LKA.008.002.011,Sevanagala,Monaragala,Uva,excluded,excl_donut,excl_donut,excl_donut,,1,3.86,0.0272,10.6308,5.4144,133.9621,0,30.2439,70.248,1.8958,23.7226,41389.3755,184.2712,0.0
+LKA.009.001.001,Eheliyagoda,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,5.2718,0.1469,11.1728,6.2244,42.8956,0,40.4709,135.7505,11.8845,97.3839,71169.4347,140.9584,0.0
+LKA.009.001.002,Kuruvita,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,poolB_planned,,1,5.6508,0.1776,11.456,6.3144,55.698,0,48.2489,187.9936,11.3978,142.2604,94465.0818,170.9942,0.0
+LKA.009.001.003,Kiriella,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,excl_donut,,1,2.6747,0.0193,10.4151,6.0404,50.2507,0,40.1764,80.1819,10.2124,7.2198,33361.1686,79.4174,0.0
+LKA.009.001.004,Ratnapura,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,poolB_planned,,1,5.9918,0.129,11.7159,5.9239,68.3524,0,54.564,527.7748,15.3097,200.0614,122508.2964,327.6825,0.0
+LKA.009.001.005,Imbulpe,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.5095,0.0378,10.9898,5.4487,98.2357,0,72.5324,863.0142,16.0059,45.4321,59268.3663,254.9642,0.0
+LKA.009.001.006,Balangoda,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.1042,0.0944,11.1853,5.9735,97.3101,0,67.9939,627.1336,13.8591,82.3558,72061.3792,183.4184,0.0
+LKA.009.001.007,Opanayake,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.4478,0.0418,10.2112,5.8383,92.0145,0,65.7963,410.4577,15.1879,15.7004,27206.3621,79.274,0.0
+LKA.009.001.008,Pelmadulla,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,poolB_planned,,1,5.6933,0.2173,11.4261,6.438,79.4315,0,60.32,239.0274,12.9334,148.4333,91684.4831,146.6551,0.0
+LKA.009.001.009,Elapatha,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,poolB_planned,,1,3.6059,0.0459,10.5845,6.1349,62.9386,0,45.2632,116.731,11.7785,18.3938,39518.1158,85.5957,0.0
+LKA.009.001.010,Ayagama,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,3.1228,0.0148,10.3654,5.2696,56.4296,0,37.9168,232.6091,15.9091,11.3328,31741.3743,163.3362,0.0
+LKA.009.001.011,Kalawana,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.4643,0.0088,10.8663,4.92,79.6062,0,47.9018,532.4459,14.8387,15.9621,52381.102,382.3417,0.0
+LKA.009.001.012,Nivithigala,Ratnapura,Sabaragamuwa,poolB,poolB_planned,poolB_planned,poolB_planned,,1,4.2673,0.0492,11.0128,5.9796,76.5995,0,53.2104,259.9123,13.7912,35.6568,60647.1256,153.4329,0.0
+LKA.009.001.013,Kahawattha,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.3192,0.076,10.7384,6.0918,88.2342,0,62.2999,395.9296,13.6471,37.5558,46091.9022,104.2314,0.0
+LKA.009.001.014,Godakawela,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.693,0.0765,11.2277,6.2032,97.9898,0,54.7048,369.6734,12.1283,54.5857,75182.9417,152.0942,0.0
+LKA.009.001.015,Weligepola,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.099,0.0326,10.3261,5.0379,103.7049,0,56.8121,240.2148,9.2351,30.1327,30518.6733,197.9795,0.0
+LKA.009.001.016,Embilipitiya,Ratnapura,Sabaragamuwa,excluded,poolC_candidate,excl_donut,excl_donut,,1,5.6256,0.0757,11.814,5.8511,125.4103,0,31.5014,120.4484,5.2267,138.7241,135134.2142,388.7465,0.0
+LKA.009.001.017,Kolonna,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,excl_donut,,0,1.6012,0.0029,10.7436,5.5628,108.7642,0,41.5293,554.6239,15.0967,2.3788,46331.5762,177.8139,0.0
+LKA.009.001.018,Kalthota,Ratnapura,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,0,0.1835,0.0004,9.4484,4.8673,116.5024,0,59.4015,235.7448,7.5308,0.1846,12687.4222,97.6178,0.0
+LKA.009.002.001,Rambukkana,Kegalle,Sabaragamuwa,poolB,poolB_construction,poolB_construction,poolB_construction,,1,4.7602,0.0971,11.3364,6.4861,71.0795,0,60.8566,156.7513,10.2309,58.3823,83816.6771,127.7754,0.0
+LKA.009.002.002,Mawanella,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.4059,0.1954,11.6285,6.8404,73.4004,0,69.0766,296.6323,12.4745,111.3589,112253.8246,120.0754,0.0
+LKA.009.002.003,Aranayake,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.8862,0.043,11.1649,6.3767,69.2637,0,67.0611,428.8449,15.456,24.3528,70606.4561,120.077,0.0
+LKA.009.002.004,Kegalle,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.8358,0.341,11.4295,6.7638,62.5247,0,57.5474,241.3493,12.0445,171.1747,91992.0989,106.2396,0.0
+LKA.009.002.005,Galigamuwa,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.8147,0.286,11.2219,6.397,57.1155,0,51.4512,169.2672,11.4208,167.5928,74748.0915,124.5753,0.0
+LKA.009.002.006,Warakapola,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,6.3446,0.3064,11.6276,6.3445,49.5211,0,43.0719,137.3848,11.6053,284.6918,112146.7806,196.9637,0.0
+LKA.009.002.007,Ruwanwella,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,5.0366,0.1161,11.1325,6.1864,42.3465,0,40.8295,123.657,11.8445,76.9733,68354.9911,140.6253,0.0
+LKA.009.002.008,Bulathkohipitiya,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.919,0.0427,10.7411,5.9108,55.2413,0,53.5751,357.0496,17.0629,25.1653,46216.5809,125.2498,0.0
+LKA.009.002.009,Yatiyantota,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,4.4728,0.0517,11.0567,5.8644,53.1278,0,52.2769,350.1316,17.0626,43.7966,63368.0295,179.8908,0.0
+LKA.009.002.010,Dehiowita,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,excl_donut,,1,5.3331,0.1127,11.2801,6.0126,44.111,0,44.0276,142.1888,13.746,103.5379,79227.1735,193.9269,0.0
+LKA.009.002.011,Deraniyagala,Kegalle,Sabaragamuwa,poolC,poolC_candidate,poolC_candidate,poolC_candidate,,1,3.6816,0.0189,10.7501,5.3468,55.8642,0,55.9417,493.7907,17.7064,19.8416,46632.5115,222.1267,0.0
