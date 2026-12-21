@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "deadlines": [
   {
    "id": "DL1",
@@ -250,7 +250,18 @@
      "finished": "2026-12-16"
     },
     {
-     "t": "02c External control pools B and C",
+     "t": "02c Steps 1-10: national network and exits, Pool B corridors, national population-weighted points, pool assignment, national Black Marble panel, detection-floor diagnosis, matching variables, balance and overlap",
+     "s": "done",
+     "due": "2027-01-17",
+     "finished": "2026-12-19"
+    },
+    {
+     "t": "Confirm with Prof. Someya: external comparisons end in 2021 (Black Marble detection floor); Pool C replaced by a coastal lowland pool",
+     "s": "todo",
+     "due": "2027-01-10"
+    },
+    {
+     "t": "02c External control pools B and C (remaining: Step 11 coastal lowland pool with E03 check, Pool B overlap)",
      "s": "todo",
      "due": "2027-01-24"
     },
@@ -478,6 +489,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-21",
+   "text": "02c Steps 1-10 done (18-19 Dec). Pools at 25 km: main 51, Pool B 14, E04 2022 cohort 9, Pool C 152. Black Marble detection floor found, so external comparisons use 2012-2021. Overlap shows full Pool C is not comparable (10 of 118 in the shared p-score range); replaced by a coastal lowland pool (Puttalam belt). Decision addenda 1-2 on GitHub; defence log D09, D10; data dictionary v1.27. Next: Step 11; confirm the 2021 window with Prof. Someya."
+  },
   {
    "date": "2026-12-16",
    "text": "The 9 never-treated divisions decided (D2 addendum): 3 crossed by E01 (Walallawita, Kalutara, Ambalantota) kept but not used as controls; 6 near-misses stay as controls; Hakmana flagged as a cut-off case; cut-off band robustness added; external controls (02c) essential. Ready to start 02c."
