@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "deadlines": [
   {
    "id": "DL1",
@@ -233,9 +233,10 @@
      "finished": "2026-12-09"
     },
     {
-     "t": "Confirm Phase I opening date",
-     "s": "todo",
-     "due": "2027-01-10"
+     "t": "Confirm Phase I opening date: 27 Nov 2011 (RDA Expressway Operation page)",
+     "s": "done",
+     "due": "2027-01-10",
+     "finished": "2026-12-22"
     },
     {
      "t": "02b Distance bands and 500 m grid cells",
@@ -489,6 +490,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-22",
+   "text": "Phase I opening date confirmed by Kokila: 27 Nov 2011 (RDA Expressway Operation, Maintenance and Management page). Same page confirms Phase II 15 Mar 2014, extension east 7 Nov 2019, Kapuduwa 2 Jul 2021; it lists the Matara-Barawakumbuka section as 23 Feb 2023, out of date order and likely a typo for 2020, to be cross-checked with the gazette."
+  },
   {
    "date": "2026-12-21",
    "text": "02c Steps 1-10 done (18-19 Dec). Pools at 25 km: main 51, Pool B 14, E04 2022 cohort 9, Pool C 152. Black Marble detection floor found, so external comparisons use 2012-2021. Overlap shows full Pool C is not comparable (10 of 118 in the shared p-score range); replaced by a coastal lowland pool (Puttalam belt). Decision addenda 1-2 on GitHub; defence log D09, D10; data dictionary v1.27. Next: Step 11; confirm the 2021 window with Prof. Someya."
