@@ -89,3 +89,6 @@ All other divisions passing the rules, outside Pool B. Matching on 2012–2013 B
 - **Pool A — internal controls:** not-yet-treated E01 divisions (treated divisions before their own opening year) + the 6 near-miss never-treated divisions. The 3 alignment-only divisions are never controls.
 - **Pool B — chosen corridors:** construction started (3), planned only (11); the E04 2022 cohort (9) is reported as Pool B (E04), used for pre-2022 years only.
 - **Pool C — coastal lowland pool:** main = west-coast belt (15); robustness C-17 (adds Katharagama, Welikanda) and C-15 km (adds Divulapitiya, Dankotuwa, Wennappuwa). The other Pool C candidates are reported as "Pool C candidates, not used (no overlap)".
+
+### Presentation rule (22 Dec 2026, Kokila)
+- Main-text maps and tables show only the final design: Treated, Pool A (near-miss), Pool B (construction, planned), Pool B (E04), Pool C (main), and one "not in the study" class for everything else. Robustness-only groups (C-17, C-15 km), Kalpitiya, Pool C candidates not used, and the detailed exclusion reasons go to an appendix map and table.

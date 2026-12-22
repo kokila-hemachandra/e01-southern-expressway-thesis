@@ -41,3 +41,12 @@ No land was acquired and no resettlement site was placed for E01 in the six non-
 - `road_crosses`: 1 if E01 or E06 crosses the division.
 - `cutoff_band`: 1 if the exit distance is within ±0.5 km of 10 km.
 - `treat_align`: opening year of the section crossing the division (alignment exposure).
+
+---
+
+## Amendment — 22 Dec 2026 (decided by Kokila): alignment-only divisions excluded from the main DiD
+- **Main design:** Walallawita, Kalutara and Ambalantota (crossed by E01, no exit within 10 km of the population-weighted point) are **excluded** from the main DiD estimation sample. They are neither treated (no access) nor valid controls (affected by land acquisition, compensation, resettlement, construction and land values).
+- **Why not code them as treated:** treatment is access to an exit (Ghani, Goswami & Kerr 2016; Doerr & Gaebler 2022). Adding non-access units would mix access with exposure without access (possible "tunnel effect") and would put a non-access unit into the 2019 cohort, which has only 3 divisions (Ambalantota).
+- **Robustness:** coded as treated from their section opening year (Walallawita 2011, Kalutara 2011, Ambalantota 2019) via `treat_align`.
+- **Other uses:** included in RQ1 descriptive convergence (51-division corridor); optional descriptive comparison with the 6 near-miss controls ("road without an exit").
+- **Presentation:** in main-text tables and maps they appear under "Excluded: crossed by E01 without an exit". The role name in data stays `alignment_only`.
