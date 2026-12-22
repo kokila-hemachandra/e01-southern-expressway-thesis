@@ -262,7 +262,7 @@
      "due": "2027-01-10"
     },
     {
-     "t": "02c External control pools: Step 11 coastal lowland pool (17 divisions, 25 km from E02/E03 exits), overlap and balance for all pools",
+     "t": "02c External control pools: Step 11 coastal lowland pool (main: west-coast belt, 15 divisions, 25 km from E02/E03 exits), overlap and balance for all pools",
      "s": "done",
      "due": "2027-01-24",
      "finished": "2026-12-22"
@@ -501,6 +501,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-22",
+   "text": "Main lowland pool amended to the contiguous west-coast belt (North Western Province, 15 divisions); Katharagama and Welikanda kept only in the 17-division robustness version. Next: Step 12 final pool table and summary map of all groups and expressways."
+  },
   {
    "date": "2026-12-22",
    "text": "02c complete (Step 11). Coastal lowland pool = 17 divisions (25 km from every E02/E03 exit; Kalpitiya excluded); robustness 15 km rule (20) and west-coast belt (15). Pool B is a selection-based check (2 of 14 in overlap). Spillover-reach band test (to 40 km, pre-set decision rule) added to Phase 2. Decision addendum 3 on GitHub; defence log D13."
