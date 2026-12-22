@@ -267,6 +267,11 @@
      "due": "2027-01-24"
     },
     {
+     "t": "Before 02d: discuss NTL per capita and the population denominator (contemporaneous vs fixed 2010 baseline; GHS-POP and Census 2012/2024; WorldPop excluded as circular)",
+     "s": "todo",
+     "due": "2027-01-14"
+    },
+    {
      "t": "02d GHSL/GAIA built-up, CHIRPS rainfall, population",
      "s": "todo",
      "due": "2027-01-28"
