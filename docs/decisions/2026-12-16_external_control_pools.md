@@ -84,3 +84,8 @@ All other divisions passing the rules, outside Pool B. Matching on 2012–2013 B
 - **Counter-argument recorded:** Katharagama resembles the treated Hambantota divisions (2020 cohort); it is kept in a robustness version because it shares the Hambantota shock, which makes it a contaminated rather than a clean control.
 - **Robustness:** (1) all 17 (adds Katharagama, Welikanda); (2) 15 km rule on the west-coast belt (adds Divulapitiya, Dankotuwa, Wennappuwa = 18).
 - **Clarification (22 Dec):** the west-coast belt is defined as lowland-pool candidates in the **Western and North Western provinces** (the west coast). Under the 25 km rule all 15 lie in North Western Province; under the 15 km robustness rule Divulapitiya (Gampaha, Western), Dankotuwa and Wennappuwa join, giving 18.
+
+### Naming used from 22 Dec 2026 (all tables, maps and the thesis)
+- **Pool A — internal controls:** not-yet-treated E01 divisions (treated divisions before their own opening year) + the 6 near-miss never-treated divisions. The 3 alignment-only divisions are never controls.
+- **Pool B — chosen corridors:** construction started (3), planned only (11); the E04 2022 cohort (9) is reported as Pool B (E04), used for pre-2022 years only.
+- **Pool C — coastal lowland pool:** main = west-coast belt (15); robustness C-17 (adds Katharagama, Welikanda) and C-15 km (adds Divulapitiya, Dankotuwa, Wennappuwa). The other Pool C candidates are reported as "Pool C candidates, not used (no overlap)".
