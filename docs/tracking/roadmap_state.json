@@ -262,9 +262,15 @@
      "due": "2027-01-10"
     },
     {
-     "t": "02c External control pools B and C (remaining: Step 11 coastal lowland pool with E03 check, Pool B overlap)",
+     "t": "02c External control pools: Step 11 coastal lowland pool (main: west-coast belt, 15 divisions, 25 km from E02/E03 exits), overlap and balance for all pools",
+     "s": "done",
+     "due": "2027-01-24",
+     "finished": "2026-12-22"
+    },
+    {
+     "t": "Before 02d: discuss NTL per capita and the population denominator (contemporaneous vs fixed 2010 baseline; GHS-POP and Census 2012/2024; WorldPop excluded as circular)",
      "s": "todo",
-     "due": "2027-01-24"
+     "due": "2027-01-14"
     },
     {
      "t": "02d GHSL/GAIA built-up, CHIRPS rainfall, population",
@@ -302,6 +308,11 @@
      "t": "2022 crisis dip and 2021 dim-group spike checks",
      "s": "todo",
      "due": "2027-02-07"
+    },
+    {
+     "t": "Spillover-reach test: extend distance bands to 40 km (reference 35-40 km) on national Black Marble; pre-set rule: 20-25 km band significant means 35 km becomes the main donut",
+     "s": "todo",
+     "due": "2027-02-12"
     },
     {
      "t": "Sigma convergence, maps of 2013, 2025 and growth",
@@ -490,6 +501,14 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-22",
+   "text": "Main lowland pool amended to the contiguous west-coast belt (North Western Province, 15 divisions); Katharagama and Welikanda kept only in the 17-division robustness version. Next: Step 12 final pool table and summary map of all groups and expressways."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "02c complete (Step 11). Coastal lowland pool = 17 divisions (25 km from every E02/E03 exit; Kalpitiya excluded); robustness 15 km rule (20) and west-coast belt (15). Pool B is a selection-based check (2 of 14 in overlap). Spillover-reach band test (to 40 km, pre-set decision rule) added to Phase 2. Decision addendum 3 on GitHub; defence log D13."
+  },
   {
    "date": "2026-12-22",
    "text": "Phase I opening date confirmed by Kokila: 27 Nov 2011 (RDA Expressway Operation, Maintenance and Management page). Same page confirms Phase II 15 Mar 2014, extension east 7 Nov 2019, Kapuduwa 2 Jul 2021; it lists the Matara-Barawakumbuka section as 23 Feb 2023, out of date order and likely a typo for 2020, to be cross-checked with the gazette."
