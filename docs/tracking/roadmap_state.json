@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "deadlines": [
   {
    "id": "DL1",
@@ -280,8 +280,9 @@
     },
     {
      "t": "02 Merge into the final analysis panel (02_ds_panel_ihs.ipynb)",
-     "s": "todo",
-     "due": "2027-01-31"
+     "s": "done",
+     "due": "2027-01-31",
+     "finished": "2026-12-23"
     },
     {
      "ms": [
@@ -502,6 +503,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "text": "02 merge done: ds_panel_main (339 divisions x 2012-2024, 69 columns) with codebook, saved in data/processed. Samples: internal 48, Pool B 62, Pool C 63, plus robustness versions. Raw cohort trends: 2014 cohort jumps at opening; 2019 cohort (Hambantota) rises before opening (defence log D16). Remaining in Phase 1: per-capita discussion, 02d, Case 2 QGIS start."
+  },
   {
    "date": "2026-12-23",
    "text": "Prof. Someya (discussed by Kokila): control groups can be used as Kokila decides, as long as each choice is justified. External-pool design (2012-2021 window, Pool C coastal lowland, 25 km rule, alignment-only excluded) stands, with justifications in the decision files and defence log D09, D13, D14."
