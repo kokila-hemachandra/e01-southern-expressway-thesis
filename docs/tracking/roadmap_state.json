@@ -269,12 +269,18 @@
      "finished": "2026-12-22"
     },
     {
-     "t": "Before 02d: discuss NTL per capita and the population denominator (contemporaneous vs fixed 2010 baseline; GHS-POP and Census 2012/2024; WorldPop excluded as circular)",
-     "s": "todo",
-     "due": "2027-01-14"
+     "t": "Before 02d: discuss NTL per capita and the population denominator (decided 23 Dec: two-layer comparison of all options; see docs/decisions/2026-12-23_population_denominator.md)",
+     "s": "done",
+     "due": "2027-01-14",
+     "finished": "2026-12-23"
     },
     {
-     "t": "02d GHSL/GAIA built-up, CHIRPS rainfall, population",
+     "t": "02d Population denominators (02d_population_denominators.ipynb): Census 2012 and 2024 matched to ds_pcode, GHS-POP epochs, WorldPop 2000-2020 and Global2; tests T1-T5 (levels, growth, circularity, timing, units); confirm the provisional main choices",
+     "s": "todo",
+     "due": "2027-01-21"
+    },
+    {
+     "t": "02e Built-up area and rainfall (02e_builtup_rainfall.ipynb): GHSL/GAIA built-up, CHIRPS rainfall",
      "s": "todo",
      "due": "2027-01-28"
     },
@@ -503,6 +509,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "text": "Per-capita light decided (two layers): Layer 1 tests every population source (Census 2012/2024, GHS-POP, WorldPop) on measurement only, with a pre-set rejection rule; Layer 2 reports every outcome option in an appendix. Provisional main: total light for the DiD plus a population decomposition; per-capita light (Census 2012) for RQ1 and the RQ3 split. 02d split into 02d (population) and 02e (built-up area and rainfall). Defence log D17."
+  },
   {
    "date": "2026-12-23",
    "text": "02 merge done: ds_panel_main (339 divisions x 2012-2024, 69 columns) with codebook, saved in data/processed. Samples: internal 48, Pool B 62, Pool C 63, plus robustness versions. Raw cohort trends: 2014 cohort jumps at opening; 2019 cohort (Hambantota) rises before opening (defence log D16). Remaining in Phase 1: per-capita discussion, 02d, Case 2 QGIS start."
