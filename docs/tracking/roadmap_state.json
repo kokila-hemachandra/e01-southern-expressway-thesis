@@ -258,8 +258,9 @@
     },
     {
      "t": "Confirm with Prof. Someya: external comparisons end in 2021 (Black Marble detection floor); Pool C replaced by a coastal lowland pool",
-     "s": "todo",
-     "due": "2027-01-10"
+     "s": "done",
+     "due": "2027-01-10",
+     "finished": "2026-12-23"
     },
     {
      "t": "02c External control pools: Step 11 coastal lowland pool (main: west-coast belt, 15 divisions, 25 km from E02/E03 exits), overlap and balance for all pools",
@@ -501,6 +502,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "text": "Prof. Someya (discussed by Kokila): control groups can be used as Kokila decides, as long as each choice is justified. External-pool design (2012-2021 window, Pool C coastal lowland, 25 km rule, alignment-only excluded) stands, with justifications in the decision files and defence log D09, D13, D14."
+  },
   {
    "date": "2026-12-22",
    "text": "02c closed (Steps 12-12b): final role table for all 339 divisions (Pools A, B, C; alignment-only excluded from the main DiD) and two design maps (main text and appendix, with rule lines). All files on GitHub. Next: message to Prof. Someya; 02 merge."

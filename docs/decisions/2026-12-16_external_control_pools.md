@@ -92,3 +92,6 @@ All other divisions passing the rules, outside Pool B. Matching on 2012–2013 B
 
 ### Presentation rule (22 Dec 2026, Kokila)
 - Main-text maps and tables show only the final design: Treated, Pool A (near-miss), Pool B (construction, planned), Pool B (E04), Pool C (main), and one "not in the study" class for everything else. Robustness-only groups (C-17, C-15 km), Kalpitiya, Pool C candidates not used, and the detailed exclusion reasons go to an appendix map and table.
+
+### Supervisor view — 23 Dec 2026
+- Kokila discussed the control-group design with Prof. Someya: the control groups can be used as she decides, as long as each choice is justified. The design above (2012–2021 window for external comparisons, Pool C = coastal lowland pool, 25 km rule, alignment-only divisions excluded from the main DiD) therefore stands; its justifications are in this file and in defence log D09, D13 and D14.
