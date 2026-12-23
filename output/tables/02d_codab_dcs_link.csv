@@ -1,0 +1,340 @@
+adm3_pcode,adm3_name,adm2_name,adm3_srcid,dcs_ds,in_2012,in_2024
+LKA.001.001.001,Colombo,Colombo,LK1103,1103,1,1
+LKA.001.001.002,Kolonnawa,Colombo,LK1106,1106,1,1
+LKA.001.001.003,Kaduwela,Colombo,LK1109,1109,1,1
+LKA.001.001.004,Homagama,Colombo,LK1112,1112,1,1
+LKA.001.001.005,Seethawaka,Colombo,LK1115,1115,1,1
+LKA.001.001.006,Padukka,Colombo,LK1118,1118,1,1
+LKA.001.001.007,Maharagama,Colombo,LK1121,1121,1,1
+LKA.001.001.008,Sri Jayawardanapura Kotte,Colombo,LK1124,1124,1,1
+LKA.001.001.009,Thimbirigasyaya,Colombo,LK1127,1127,1,1
+LKA.001.001.010,Dehiwala,Colombo,LK1130,1130,1,1
+LKA.001.001.011,Ratmalana,Colombo,LK1131,1131,1,1
+LKA.001.001.012,Moratuwa,Colombo,LK1133,1133,1,1
+LKA.001.001.013,Kesbewa,Colombo,LK1136,1136,1,1
+LKA.001.002.001,Negombo,Gampaha,LK1203,1203,1,1
+LKA.001.002.002,Katana,Gampaha,LK1206,1206,1,1
+LKA.001.002.003,Divulapitiya,Gampaha,LK1209,1209,1,1
+LKA.001.002.004,Mirigama,Gampaha,LK1212,1212,1,1
+LKA.001.002.005,Minuwangoda,Gampaha,LK1215,1215,1,1
+LKA.001.002.006,Wattala,Gampaha,LK1218,1218,1,1
+LKA.001.002.007,Ja Ela,Gampaha,LK1221,1221,1,1
+LKA.001.002.008,Gampaha,Gampaha,LK1224,1224,1,1
+LKA.001.002.009,Attanagalla,Gampaha,LK1227,1227,1,1
+LKA.001.002.010,Dompe,Gampaha,LK1230,1230,1,1
+LKA.001.002.011,Mahara,Gampaha,LK1233,1233,1,1
+LKA.001.002.012,Kelaniya,Gampaha,LK1236,1236,1,1
+LKA.001.002.013,Biyagama,Gampaha,LK1239,1239,1,1
+LKA.001.003.001,Panadura,Kalutara,LK1303,1303,1,1
+LKA.001.003.002,Bandaragama,Kalutara,LK1306,1306,1,1
+LKA.001.003.003,Horana,Kalutara,LK1309,1309,1,1
+LKA.001.003.004,Ingiriya,Kalutara,LK1310,1310,1,1
+LKA.001.003.005,Bulathsinhala,Kalutara,LK1312,1312,1,1
+LKA.001.003.006,Madurawala,Kalutara,LK1315,1315,1,1
+LKA.001.003.007,Millaniya,Kalutara,LK1318,1318,1,1
+LKA.001.003.008,Kalutara,Kalutara,LK1321,1321,1,1
+LKA.001.003.009,Beruwala,Kalutara,LK1324,1324,1,1
+LKA.001.003.010,Dodangoda,Kalutara,LK1327,1327,1,1
+LKA.001.003.011,Matugama,Kalutara,LK1330,1330,1,1
+LKA.001.003.012,Agalawatta,Kalutara,LK1333,1333,1,1
+LKA.001.003.013,Palindanuwara,Kalutara,LK1336,1336,1,1
+LKA.001.003.014,Walallawita,Kalutara,LK1339,1339,1,1
+LKA.002.001.001,Tumpane,Kandy,LK2103,2103,1,1
+LKA.002.001.002,Poojapitiya,Kandy,LK2106,2106,1,1
+LKA.002.001.003,Akurana,Kandy,LK2109,2109,1,1
+LKA.002.001.004,Pathadumbara,Kandy,LK2112,2112,1,1
+LKA.002.001.005,Panvila,Kandy,LK2115,2115,1,1
+LKA.002.001.006,Ududumbara,Kandy,LK2118,2118,1,1
+LKA.002.001.007,Minipe,Kandy,LK2121,2121,1,1
+LKA.002.001.008,Medadumbara,Kandy,LK2124,2124,1,1
+LKA.002.001.009,Kundasale,Kandy,LK2127,2127,1,1
+LKA.002.001.010,Gangawata Korale,Kandy,LK2130,2130,1,1
+LKA.002.001.011,Harispattuwa,Kandy,LK2133,2133,1,1
+LKA.002.001.012,Hatharaliyadda,Kandy,LK2134,2134,1,1
+LKA.002.001.013,Yatinuwara,Kandy,LK2136,2136,1,1
+LKA.002.001.014,Udunuwara,Kandy,LK2139,2139,1,1
+LKA.002.001.015,Doluwa,Kandy,LK2142,2142,1,1
+LKA.002.001.016,Pathahewaheta,Kandy,LK2145,2145,1,1
+LKA.002.001.017,Deltota,Kandy,LK2148,2148,1,1
+LKA.002.001.018,Udapalatha,Kandy,LK2151,2151,1,1
+LKA.002.001.019,Ganga Ihala Korale,Kandy,LK2154,2154,1,1
+LKA.002.001.020,Pasbagekorale,Kandy,LK2157,2157,1,1
+LKA.002.002.001,Galewela,Matale,LK2203,2203,1,1
+LKA.002.002.002,Dambulla,Matale,LK2206,2206,1,1
+LKA.002.002.003,Naula,Matale,LK2209,2209,1,1
+LKA.002.002.004,Pallepola,Matale,LK2212,2212,1,1
+LKA.002.002.005,Yatawatta,Matale,LK2215,2215,1,1
+LKA.002.002.006,Matale,Matale,LK2218,2218,1,1
+LKA.002.002.007,Ambanganga,Matale,LK2221,2221,1,1
+LKA.002.002.008,Laggala,Matale,LK2224,2224,1,1
+LKA.002.002.009,Wilgamuwa,Matale,LK2227,2227,1,1
+LKA.002.002.010,Rattota,Matale,LK2230,2230,1,1
+LKA.002.002.011,Ukuwela,Matale,LK2233,2233,1,1
+LKA.002.003.001,Kothmale East,Nuwara Eliya,LK2303,2303,1,1
+LKA.002.003.002,Hanguranketa,Nuwara Eliya,LK2306,2306,1,1
+LKA.002.003.003,Nildandahinna,Nuwara Eliya,LK2309,2309,1,1
+LKA.002.003.004,Nuwara Eliya,Nuwara Eliya,LK2312,2312,1,1
+LKA.002.003.005,Ambagamuwa Korale,Nuwara Eliya,LK2315,2315,1,1
+LKA.002.003.006,Mathurata,Nuwara Eliya,LK2318,2318,0,0
+LKA.002.003.007,Kothmale West,Nuwara Eliya,LK2321,2321,0,0
+LKA.002.003.008,Walapane,Nuwara Eliya,LK2324,2324,0,0
+LKA.002.003.009,Thalawakele,Nuwara Eliya,LK2327,2327,0,0
+LKA.002.003.010,Norwood,Nuwara Eliya,LK2330,2330,0,0
+LKA.003.001.001,Bentota,Galle,LK3103,3103,1,1
+LKA.003.001.002,Balapitiya,Galle,LK3106,3106,1,1
+LKA.003.001.003,Karandeniya,Galle,LK3109,3109,1,1
+LKA.003.001.004,Elpitiya,Galle,LK3112,3112,1,1
+LKA.003.001.005,Niyagama,Galle,LK3115,3115,1,1
+LKA.003.001.006,Thawalama,Galle,LK3118,3118,1,1
+LKA.003.001.007,Neluwa,Galle,LK3121,3121,1,1
+LKA.003.001.008,Nagoda,Galle,LK3124,3124,1,1
+LKA.003.001.009,Baddegama,Galle,LK3127,3127,1,1
+LKA.003.001.010,Welivitiya-Divitura,Galle,LK3130,3130,1,1
+LKA.003.001.011,Ambalangoda,Galle,LK3133,3133,1,1
+LKA.003.001.012,Gonapinuwala,Galle,LK3134,3134,1,1
+LKA.003.001.013,Hikkaduwa,Galle,LK3136,3136,1,1
+LKA.003.001.014,Galle 4 Gravets,Galle,LK3139,3139,1,1
+LKA.003.001.015,Bope-Poddala,Galle,LK3142,3142,1,1
+LKA.003.001.016,Akmeemana,Galle,LK3145,3145,1,1
+LKA.003.001.017,Yakkalamulla,Galle,LK3148,3148,1,1
+LKA.003.001.018,Imaduwa,Galle,LK3151,3151,1,1
+LKA.003.001.019,Habaraduwa,Galle,LK3154,3154,1,1
+LKA.003.001.020,Wanduramba,Galle,LK3157,3157,0,0
+LKA.003.001.021,Madampagama,Galle,LK3160,3160,0,0
+LKA.003.001.022,Rathgama,Galle,LK3163,3163,0,0
+LKA.003.002.001,Pitabaddara,Matara,LK3203,3203,1,1
+LKA.003.002.002,Kotapola,Matara,LK3206,3206,1,1
+LKA.003.002.003,Pasgoda,Matara,LK3209,3209,1,1
+LKA.003.002.004,Mulatiyana,Matara,LK3212,3212,1,1
+LKA.003.002.005,Athuraliya,Matara,LK3215,3215,1,1
+LKA.003.002.006,Akuressa,Matara,LK3218,3218,1,1
+LKA.003.002.007,Welipitiya,Matara,LK3221,3221,1,1
+LKA.003.002.008,Malimbada,Matara,LK3224,3224,1,1
+LKA.003.002.009,Kaburupitiya,Matara,LK3227,3227,1,1
+LKA.003.002.010,Hakmana,Matara,LK3230,3230,1,1
+LKA.003.002.011,Kirinda Puhulwella,Matara,LK3233,3233,1,1
+LKA.003.002.012,Thihagoda,Matara,LK3236,3236,1,1
+LKA.003.002.013,Weligama,Matara,LK3239,3239,1,1
+LKA.003.002.014,Matara Four Gravets,Matara,LK3242,3242,1,1
+LKA.003.002.015,Devinuwara,Matara,LK3245,3245,1,1
+LKA.003.002.016,Dikwella,Matara,LK3248,3248,1,1
+LKA.003.003.001,Sooriyawewa,Hambantota,LK3303,3303,1,1
+LKA.003.003.002,Lunugamwehera,Hambantota,LK3306,3306,1,1
+LKA.003.003.003,Thissamaharama,Hambantota,LK3309,3309,1,1
+LKA.003.003.004,Hambantota,Hambantota,LK3312,3312,1,1
+LKA.003.003.005,Ambalantota,Hambantota,LK3315,3315,1,1
+LKA.003.003.006,Angunakolapelessa,Hambantota,LK3318,3318,1,1
+LKA.003.003.007,Weeraketiya,Hambantota,LK3321,3321,1,1
+LKA.003.003.008,Katuwana,Hambantota,LK3324,3324,1,1
+LKA.003.003.009,Walasmulla,Hambantota,LK3325,3325,1,1
+LKA.003.003.010,Okewela,Hambantota,LK3327,3327,1,1
+LKA.003.003.011,Beliatta,Hambantota,LK3330,3330,1,1
+LKA.003.003.012,Tangalle,Hambantota,LK3333,3333,1,1
+LKA.004.001.001,Islands North (Kayts),Jaffna,LK4103,4103,1,1
+LKA.004.001.002,Karainagar,Jaffna,LK4104,4104,1,1
+LKA.004.001.003,Valikamam West (Chankanai),Jaffna,LK4106,4106,1,1
+LKA.004.001.004,Valikamam South West (Sandilipay),Jaffna,LK4109,4109,1,1
+LKA.004.001.005,Valikamam North (Thllippalai),Jaffna,LK4112,4112,1,1
+LKA.004.001.006,Valikamam South (Uduvil),Jaffna,LK4115,4115,1,1
+LKA.004.001.007,Valikamam East (Kopay),Jaffna,LK4118,4118,1,1
+LKA.004.001.008,Vadamaradchchi South-West (Karaveddy),Jaffna,LK4121,4121,1,1
+LKA.004.001.009,Vadamaradchchi East,Jaffna,LK4124,4124,1,1
+LKA.004.001.010,Vadamaradchi North (Point Pedro),Jaffna,LK4127,4127,1,1
+LKA.004.001.011,Thenmaradchi (Chavakachcheri),Jaffna,LK4130,4130,1,1
+LKA.004.001.012,Nallur,Jaffna,LK4133,4133,1,1
+LKA.004.001.013,Jaffna,Jaffna,LK4136,4136,1,1
+LKA.004.001.014,Islands South (Velanai),Jaffna,LK4139,4139,1,1
+LKA.004.001.015,Delft,Jaffna,LK4142,4142,1,1
+LKA.004.002.001,Mannar Town,Mannar,LK4203,4203,1,1
+LKA.004.002.002,Manthai West,Mannar,LK4206,4206,1,1
+LKA.004.002.003,Madhu,Mannar,LK4209,4209,1,1
+LKA.004.002.004,Nanaddan,Mannar,LK4212,4212,1,1
+LKA.004.002.005,Musali,Mannar,LK4215,4215,1,1
+LKA.004.003.001,Vavuniya North,Vavuniya,LK4303,4303,1,1
+LKA.004.003.002,Vavuniya South,Vavuniya,LK4306,4306,1,1
+LKA.004.003.003,Vavuniya,Vavuniya,LK4309,4309,1,1
+LKA.004.003.004,Vengalacheddikulam,Vavuniya,LK4312,4312,1,1
+LKA.004.004.001,Thunukkai,Mullaitivu,LK4403,4403,1,1
+LKA.004.004.002,Manthai East,Mullaitivu,LK4406,4406,1,1
+LKA.004.004.003,Puthukkudiyiruppu,Mullaitivu,LK4409,4409,1,1
+LKA.004.004.004,Oddusuddan,Mullaitivu,LK4412,4412,1,1
+LKA.004.004.005,Maritimepattu,Mullaitivu,LK4415,4415,1,1
+LKA.004.004.006,Welioya,Mullaitivu,LK4418,4418,1,1
+LKA.004.005.001,Pachchilaipalli,Kilinochchi,LK4503,4503,1,1
+LKA.004.005.002,Kandavalai,Kilinochchi,LK4506,4506,1,1
+LKA.004.005.003,Karachchi,Kilinochchi,LK4509,4509,1,1
+LKA.004.005.004,Poonakary,Kilinochchi,LK4512,4512,1,1
+LKA.005.001.001,Koralai Pattu North,Batticaloa,LK5103,5103,1,1
+LKA.005.001.002,Koralai Pattu Central,Batticaloa,LK5104,5104,1,1
+LKA.005.001.003,Koralai Pattu West,Batticaloa,LK5106,5106,1,1
+LKA.005.001.004,Koralai Pattu,Batticaloa,LK5109,5109,1,1
+LKA.005.001.005,Koralai Pattu South,Batticaloa,LK5110,5110,1,1
+LKA.005.001.006,Eravur Pattu,Batticaloa,LK5115,5115,1,1
+LKA.005.001.007,Manmunai North,Batticaloa,LK5118,5118,1,1
+LKA.005.001.008,Manmunai West,Batticaloa,LK5121,5121,1,1
+LKA.005.001.009,Kattankudy,Batticaloa,LK5124,5124,1,1
+LKA.005.001.010,Manmunai Pattu,Batticaloa,LK5127,5127,1,1
+LKA.005.001.011,Manmunai South West,Batticaloa,LK5130,5130,1,1
+LKA.005.001.012,Porativu Pattu,Batticaloa,LK5133,5133,1,1
+LKA.005.001.013,Manmunai South & Eruvil Pattu,Batticaloa,LK5136,5136,1,1
+LKA.005.001.014,Eravur Town,Batticaloa,LK5139,5139,0,0
+LKA.005.002.001,Dehiattakandiya,Ampara,LK5203,5203,1,1
+LKA.005.002.002,Padiyathalawa,Ampara,LK5206,5206,1,1
+LKA.005.002.003,Mahaoya,Ampara,LK5209,5209,1,1
+LKA.005.002.004,Uhana,Ampara,LK5212,5212,1,1
+LKA.005.002.005,Ampara,Ampara,LK5215,5215,1,1
+LKA.005.002.006,Navithanveli,Ampara,LK5216,5216,1,1
+LKA.005.002.007,Sammanthurai,Ampara,LK5218,5218,1,1
+LKA.005.002.008,Kalmunai,Ampara,LK5221,5221,1,1
+LKA.005.002.009,Sainthamaruthu,Ampara,LK5225,5225,1,1
+LKA.005.002.010,Karaitivu,Ampara,LK5227,5227,1,1
+LKA.005.002.011,Nintavur,Ampara,LK5230,5230,1,1
+LKA.005.002.012,Addalaichenai,Ampara,LK5233,5233,1,1
+LKA.005.002.013,Irakkamam,Ampara,LK5234,5234,1,1
+LKA.005.002.014,Akkaraipattu,Ampara,LK5236,5236,1,1
+LKA.005.002.015,Alayadivembu,Ampara,LK5239,5239,1,1
+LKA.005.002.016,Damana,Ampara,LK5242,5242,1,1
+LKA.005.002.017,Tirukkovil,Ampara,LK5245,5245,1,1
+LKA.005.002.018,Pottuvil,Ampara,LK5248,5248,1,1
+LKA.005.002.019,Lahugala,Ampara,LK5251,5251,1,1
+LKA.005.003.001,Padavi Sri Pura,Trincomalee,LK5303,5303,1,1
+LKA.005.003.002,Kuchchaweli,Trincomalee,LK5306,5306,1,1
+LKA.005.003.003,Gomarankadawala,Trincomalee,LK5309,5309,1,1
+LKA.005.003.004,Morawewa,Trincomalee,LK5312,5312,1,1
+LKA.005.003.005,Town & Gravets,Trincomalee,LK5315,5315,1,1
+LKA.005.003.006,Thambalagamuwa,Trincomalee,LK5318,5318,1,1
+LKA.005.003.007,Kantale,Trincomalee,LK5321,5321,1,1
+LKA.005.003.008,Kinniya,Trincomalee,LK5324,5324,1,1
+LKA.005.003.009,Muthur,Trincomalee,LK5327,5327,1,1
+LKA.005.003.010,Seruvila,Trincomalee,LK5330,5330,1,1
+LKA.005.003.011,Verugal,Trincomalee,LK5333,5333,1,1
+LKA.006.001.001,Giribawa,Kurunegala,LK6103,6103,1,1
+LKA.006.001.002,Galgamuwa,Kurunegala,LK6106,6106,1,1
+LKA.006.001.003,Ehetuwewa,Kurunegala,LK6109,6109,1,1
+LKA.006.001.004,Ambanpola,Kurunegala,LK6112,6112,1,1
+LKA.006.001.005,Kotawehera,Kurunegala,LK6115,6115,1,1
+LKA.006.001.006,Rasnayakapura,Kurunegala,LK6118,6118,1,1
+LKA.006.001.007,Nikaweratiya,Kurunegala,LK6121,6121,1,1
+LKA.006.001.008,Maho,Kurunegala,LK6124,6124,1,1
+LKA.006.001.009,Polpitigama,Kurunegala,LK6127,6127,1,1
+LKA.006.001.010,Ibbagamuwa,Kurunegala,LK6130,6130,1,1
+LKA.006.001.011,Ganewatta,Kurunegala,LK6133,6133,1,1
+LKA.006.001.012,Wariyapola,Kurunegala,LK6136,6136,1,1
+LKA.006.001.013,Kobeigane,Kurunegala,LK6139,6139,1,1
+LKA.006.001.014,Bingiriya,Kurunegala,LK6142,6142,1,1
+LKA.006.001.015,Panduwasnuwara West,Kurunegala,LK6145,6145,1,1
+LKA.006.001.016,Panduwasnuwara East,Kurunegala,LK6148,6148,1,1
+LKA.006.001.017,Bamunakotuwa,Kurunegala,LK6149,6149,1,1
+LKA.006.001.018,Maspotha,Kurunegala,LK6151,6151,1,1
+LKA.006.001.019,Kurunegala,Kurunegala,LK6154,6154,1,1
+LKA.006.001.020,Mallawapitiya,Kurunegala,LK6157,6157,1,1
+LKA.006.001.021,Mawathagama,Kurunegala,LK6160,6160,1,1
+LKA.006.001.022,Rideegama,Kurunegala,LK6163,6163,1,1
+LKA.006.001.023,Weerabugedara,Kurunegala,LK6166,6166,1,1
+LKA.006.001.024,Kuliyapitiya East,Kurunegala,LK6169,6169,1,1
+LKA.006.001.025,Kuliyapitiya West,Kurunegala,LK6172,6172,1,1
+LKA.006.001.026,Udubaddawa,Kurunegala,LK6175,6175,1,1
+LKA.006.001.027,Pannala,Kurunegala,LK6178,6178,1,1
+LKA.006.001.028,Narammala,Kurunegala,LK6181,6181,1,1
+LKA.006.001.029,Alawwa,Kurunegala,LK6184,6184,1,1
+LKA.006.001.030,Polgahawela,Kurunegala,LK6187,6187,1,1
+LKA.006.002.001,Kalpitiya,Puttalam,LK6203,6203,1,1
+LKA.006.002.002,Vanathavilluwa,Puttalam,LK6206,6206,1,1
+LKA.006.002.003,Karuwalagaswewa,Puttalam,LK6209,6209,1,1
+LKA.006.002.004,Nawagattegama,Puttalam,LK6212,6212,1,1
+LKA.006.002.005,Puttalam,Puttalam,LK6215,6215,1,1
+LKA.006.002.006,Mundel,Puttalam,LK6218,6218,1,1
+LKA.006.002.007,Mahakumbukkadawala,Puttalam,LK6221,6221,1,1
+LKA.006.002.008,Anamaduwa,Puttalam,LK6224,6224,1,1
+LKA.006.002.009,Pallama,Puttalam,LK6227,6227,1,1
+LKA.006.002.010,Arachchikattuwa,Puttalam,LK6230,6230,1,1
+LKA.006.002.011,Chilaw,Puttalam,LK6233,6233,1,1
+LKA.006.002.012,Madampe,Puttalam,LK6236,6236,1,1
+LKA.006.002.013,Mahawewa,Puttalam,LK6239,6239,1,1
+LKA.006.002.014,Nattandiya,Puttalam,LK6242,6242,1,1
+LKA.006.002.015,Wennappuwa,Puttalam,LK6245,6245,1,1
+LKA.006.002.016,Dankotuwa,Puttalam,LK6248,6248,1,1
+LKA.007.001.001,Padaviya,Anuradhapura,LK7103,7103,1,1
+LKA.007.001.002,Kebithigollewa,Anuradhapura,LK7106,7106,1,1
+LKA.007.001.003,Medawachchiya,Anuradhapura,LK7109,7109,1,1
+LKA.007.001.004,Mahawilachchiya,Anuradhapura,LK7112,7112,1,1
+LKA.007.001.005,Nuwaragam Palatha Central,Anuradhapura,LK7115,7115,1,1
+LKA.007.001.006,Rambewa,Anuradhapura,LK7118,7118,1,1
+LKA.007.001.007,Kahatagasdigiliya,Anuradhapura,LK7121,7121,1,1
+LKA.007.001.008,Horowpathana,Anuradhapura,LK7124,7124,1,1
+LKA.007.001.009,Galenbidunuwewa,Anuradhapura,LK7127,7127,1,1
+LKA.007.001.010,Mihinthale,Anuradhapura,LK7130,7130,1,1
+LKA.007.001.011,Nuwaragam Palatha East,Anuradhapura,LK7133,7133,1,1
+LKA.007.001.012,Nachchaduwa,Anuradhapura,LK7136,7136,1,1
+LKA.007.001.013,Nochchiyagama,Anuradhapura,LK7139,7139,1,1
+LKA.007.001.014,Rajanganaya,Anuradhapura,LK7142,7142,1,1
+LKA.007.001.015,Thambuththegama,Anuradhapura,LK7145,7145,1,1
+LKA.007.001.016,Thalawa,Anuradhapura,LK7148,7148,1,1
+LKA.007.001.017,Thirappane,Anuradhapura,LK7151,7151,1,1
+LKA.007.001.018,Kekirawa,Anuradhapura,LK7154,7154,1,1
+LKA.007.001.019,Palugaswewa,Anuradhapura,LK7157,7157,1,1
+LKA.007.001.020,Ipalogama,Anuradhapura,LK7160,7160,1,1
+LKA.007.001.021,Galnewa,Anuradhapura,LK7163,7163,1,1
+LKA.007.001.022,Palagala,Anuradhapura,LK7166,7166,1,1
+LKA.007.002.001,Higurakgoda,Polonnaruwa,LK7203,7203,1,1
+LKA.007.002.002,Medirigiriya,Polonnaruwa,LK7206,7206,1,1
+LKA.007.002.003,Lankapura,Polonnaruwa,LK7209,7209,1,1
+LKA.007.002.004,Welikanda,Polonnaruwa,LK7210,7210,1,1
+LKA.007.002.005,Dimbulagala,Polonnaruwa,LK7212,7212,1,1
+LKA.007.002.006,Thamankaduwa,Polonnaruwa,LK7215,7215,1,1
+LKA.007.002.007,Elahera,Polonnaruwa,LK7218,7218,1,1
+LKA.008.001.001,Mahiyanganaya,Badulla,LK8103,8103,1,1
+LKA.008.001.002,Rideemaliyadda,Badulla,LK8106,8106,1,1
+LKA.008.001.003,Meegahakiula,Badulla,LK8109,8109,1,1
+LKA.008.001.004,Kandeketiya,Badulla,LK8112,8112,1,1
+LKA.008.001.005,Soranathota,Badulla,LK8115,8115,1,1
+LKA.008.001.006,Passara,Badulla,LK8118,8118,1,1
+LKA.008.001.007,Lunugala,Badulla,LK8119,8119,1,1
+LKA.008.001.008,Badulla,Badulla,LK8121,8121,1,1
+LKA.008.001.009,Hali-Ela,Badulla,LK8124,8124,1,1
+LKA.008.001.010,Uvaparanagama,Badulla,LK8127,8127,1,1
+LKA.008.001.011,Welimada,Badulla,LK8130,8130,1,1
+LKA.008.001.012,Bandarawela,Badulla,LK8133,8133,1,1
+LKA.008.001.013,Ella,Badulla,LK8136,8136,1,1
+LKA.008.001.014,Haputale,Badulla,LK8139,8139,1,1
+LKA.008.001.015,Haldummulla,Badulla,LK8142,8142,1,1
+LKA.008.002.001,Bibile,Monaragala,LK8203,8203,1,1
+LKA.008.002.002,Madulla,Monaragala,LK8206,8206,1,1
+LKA.008.002.003,Medagama,Monaragala,LK8209,8209,1,1
+LKA.008.002.004,Siyambalanduwa,Monaragala,LK8212,8212,1,1
+LKA.008.002.005,Monaragala,Monaragala,LK8215,8215,1,1
+LKA.008.002.006,Badalkumbura,Monaragala,LK8218,8218,1,1
+LKA.008.002.007,Wellawaya,Monaragala,LK8221,8221,1,1
+LKA.008.002.008,Buttala,Monaragala,LK8224,8224,1,1
+LKA.008.002.009,Katharagama,Monaragala,LK8227,8227,1,1
+LKA.008.002.010,Thanamalwila,Monaragala,LK8230,8230,1,1
+LKA.008.002.011,Sevanagala,Monaragala,LK8233,8233,1,1
+LKA.009.001.001,Eheliyagoda,Ratnapura,LK9103,9103,1,1
+LKA.009.001.002,Kuruvita,Ratnapura,LK9106,9106,1,1
+LKA.009.001.003,Kiriella,Ratnapura,LK9109,9109,1,1
+LKA.009.001.004,Ratnapura,Ratnapura,LK9112,9112,1,1
+LKA.009.001.005,Imbulpe,Ratnapura,LK9115,9115,1,1
+LKA.009.001.006,Balangoda,Ratnapura,LK9118,9118,1,1
+LKA.009.001.007,Opanayake,Ratnapura,LK9121,9121,1,1
+LKA.009.001.008,Pelmadulla,Ratnapura,LK9124,9124,1,1
+LKA.009.001.009,Elapatha,Ratnapura,LK9127,9127,1,1
+LKA.009.001.010,Ayagama,Ratnapura,LK9130,9130,1,1
+LKA.009.001.011,Kalawana,Ratnapura,LK9133,9133,1,1
+LKA.009.001.012,Nivithigala,Ratnapura,LK9136,9136,1,1
+LKA.009.001.013,Kahawattha,Ratnapura,LK9139,9139,1,1
+LKA.009.001.014,Godakawela,Ratnapura,LK9142,9142,1,1
+LKA.009.001.015,Weligepola,Ratnapura,LK9145,9145,1,1
+LKA.009.001.016,Embilipitiya,Ratnapura,LK9148,9148,1,1
+LKA.009.001.017,Kolonna,Ratnapura,LK9151,9151,1,1
+LKA.009.001.018,Kalthota,Ratnapura,LK9154,9154,0,0
+LKA.009.002.001,Rambukkana,Kegalle,LK9203,9203,1,1
+LKA.009.002.002,Mawanella,Kegalle,LK9206,9206,1,1
+LKA.009.002.003,Aranayake,Kegalle,LK9209,9209,1,1
+LKA.009.002.004,Kegalle,Kegalle,LK9212,9212,1,1
+LKA.009.002.005,Galigamuwa,Kegalle,LK9215,9215,1,1
+LKA.009.002.006,Warakapola,Kegalle,LK9218,9218,1,1
+LKA.009.002.007,Ruwanwella,Kegalle,LK9221,9221,1,1
+LKA.009.002.008,Bulathkohipitiya,Kegalle,LK9224,9224,1,1
+LKA.009.002.009,Yatiyantota,Kegalle,LK9227,9227,1,1
+LKA.009.002.010,Dehiowita,Kegalle,LK9230,9230,1,1
+LKA.009.002.011,Deraniyagala,Kegalle,LK9233,9233,1,1
