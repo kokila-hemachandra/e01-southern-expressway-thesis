@@ -20,6 +20,11 @@ Local master copy (since 7 Dec 2026): large files in `data/raw/large/`, restrict
 |---|---|---|---|---|
 | `Chiovelli NTL/bloomtopcode_fix.zip` + extracted `DMSP1992-2025_bltcfix.tif` | 834 MB zip; 28-48 MB per tif | Chiovelli et al., *Economic Journal* 2026, ueaf134; Zenodo doi.org/10.5281/zenodo.20557570 (CC BY 4.0); downloaded 2026-11-09 | No (size) | 01a (main series) |
 | `Chen_NTL/2000-2002_Version2.zip` | 89-145 MB each | Chen et al. (2021) | No (size) | 01b (robustness) |
+| `census/cph2012_final_report.pdf` | 108 MB | DCS Sri Lanka, Census of Population and Housing 2012, Final Report (statistics.gov.lk); downloaded 2026-12-23 | No (size) | 02d (official 2012 DS totals for raking) |
+| `data/raw/census/2012/cph2012_gn_population_hdx.xlsx` | 5.5 MB | 2012 Census by GN division (DCS codes), with 2013-22 projections (not used); HDX "Sri Lanka - Population and Housing Census of 2012" (OCHA ROAP; sources DCS, DMC), file `lka_pop_censusproj2022_wfpocha.xlsx`; downloaded 2026-12-23. GN sums are 0.1-0.7% below official 2012 district totals, so raked to official totals in 02d | Yes | 02d |
+| `data/raw/census/2012/cph2012_district_totals_abstract2024.pdf` | 0.9 MB | DCS Statistical Abstract 2024, Table 2.6 (2012 Census by district) | Yes | 02d (check) |
+| `data/raw/census/2024/cph2024_gn_population.xlsx` | 1.5 MB | DCS, CPH 2024, GN-level population by sex and age group (sheet labelled provisional; sums to the final total 21,781,800); downloaded 2026-12-23 | Yes | 02d |
+| `data/raw/census/2024/cph2024_ds_report.pdf` | 7.8 MB | DCS, CPH 2024, Basic Population Information by Districts and DS Divisions (2012 district totals in Table 1) | Yes | 02d (check) |
 | EOG VNL annual (VIIRS) | - | Google Earth Engine `ANNUAL_V21` (2013-2021), `ANNUAL_V22` (2022-2023); pulled in code | Zonal sums only | 01d |
 | Li NTL series | - | (add source) | (add) | 01c (diagnostic only) |
 | `SL GADM/lka_admin_boundaries.{shp,gdb,geojson}.zip` | 58-133 MB | HDX (Humanitarian Data Exchange), Sri Lanka admin boundaries | No (size) | 02, maps |
