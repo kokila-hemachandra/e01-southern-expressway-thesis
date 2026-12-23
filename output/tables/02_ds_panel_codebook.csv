@@ -1,0 +1,70 @@
+column,description,built_in,dtype,missing
+ds_pcode,COD-AB DS division P-code (panel key with year),S2,object,0
+ds_name,DS division name,S2,object,0
+district,District (COD-AB admin 2),S2,object,0
+province,Province (COD-AB admin 1),S2,object,0
+year,"Year, 2012–2024",S2,int64,0
+role,"Final role from 02c Step 12 (treated, poolA_nearmiss, alignment_only, poolB_*, poolC_*, excl_*)",S2,object,0
+exposure_class,access / alignment_only / near_miss / external_pool / none,S4,object,0
+in_frame93,1 = one of the 93 frame divisions (02a),S2,int64,0
+in_s10,1 = main sample (51; D2 rule),S2,int64,0
+treated,1 = exit within 10 km of the population-weighted point (42),S2,int64,0
+poolA,1 = internal comparison: treated + near-miss (48),S2,int64,0
+poolA_nearmiss,1 = never-treated near-miss control (6),S2,int64,0
+alignment_only,"1 = crossed by E01, no exit; excluded from main DiD (3)",S2,int64,0
+poolB,"1 = Pool B, chosen corridor (construction 3 + planned 11)",S2,int64,0
+poolB_E04,"1 = Pool B (E04), opened Jan 2022; pre-2022 years only (9)",S2,int64,0
+poolC,"1 = Pool C main, coastal lowland west-coast belt (15)",S2,int64,0
+poolC_rob17,"1 = Pool C robustness C-17 (main + Katharagama, Welikanda)",S2,int64,0
+poolC_rob15km,"1 = Pool C robustness C-15 km (main + Divulapitiya, Dankotuwa, Wennappuwa)",S2,int64,0
+pool_d15,02c pool label with a 15 km donut (sensitivity),S2,object,0
+pool_d25,02c pool label with the 25 km donut (main),S2,object,0
+pool_d35,02c pool label with a 35 km donut (sensitivity),S2,object,0
+ihs_bm,"MAIN OUTCOME: asinh(total Black Marble light); 01f for frame, national for others",S3,float64,0
+bm_sum,Total Black Marble light (nW·cm⁻²·sr⁻¹ summed over pixel centres),S3,float64,0
+bm_npix,Pixels in the division,S3,float64,0
+bm_nlit,Lit pixels (> 0),S3,float64,0
+bm_source,Source of ihs_bm: 01f or 02c_national,S3,object,0
+ihs_bm_nat,"asinh(total Black Marble light), national extraction for all divisions (external samples)",S3,float64,0
+bm_sum_nat,"Total Black Marble light, national extraction",S3,float64,0
+ihs_eog_v21,"ROBUSTNESS OUTCOME: asinh(total EOG annual light), V2.1 years 2013–2021 only",S3,float64,3570
+eog_sum,"Total EOG annual light (all available years, frame only)",S3,float64,3291
+eog_version,"EOG product version (V21 to 2021, V22 from 2022)",S3,object,3291
+cohort,Treatment cohort: opening year of first exit within 10 km; 0 = never treated,S2,int64,0
+post,1 = year ≥ cohort (treated years),S4,int64,0
+event_time,year − cohort (empty if never treated),S4,float64,3861
+cohort_full,Cohort as first full calendar year after opening (robustness),S4,int64,0
+cohort_R5,Cohort with a 5 km exit rule (robustness),S4,int64,0
+cohort_R15,Cohort with a 15 km exit rule (robustness),S4,int64,0
+cohort_cen,Cohort measured from the centroid (robustness),S4,int64,0
+cohort_align,Cohort with alignment-only treated from section opening (robustness),S4,int64,0
+road_crosses,1 = E01/E06 crosses the division,S4,int64,0
+road_cw_km,E01/E06 carriageway-km inside the division (both directions),S4,float64,0
+road_km_approx,Approximate road length inside the division (carriageway-km / 2),S4,float64,0
+dist_exit_km,Distance from population-weighted point to nearest exit (frame only),S4,float64,3198
+cutoff_band,1 = dist_exit_km within 9.5–10.5 km (robustness exclusion),S4,int64,0
+ihs_ntl_1214,"asinh(mean total light 2012–2014), pre-treatment covariate",S5,float64,0
+bright_1214,Mean radiance per pixel 2012–2014,S5,float64,0
+pop2010,Population 2010 (GHS-POP),S5,float64,0
+ln_pop2010,log population 2010,S5,float64,0
+ln_density,log population density 2010,S5,float64,0
+dist_colombo_km,Distance to Colombo (km),S5,float64,0
+coastal,1 = division has more than 1 km of coastline,S5,int64,0
+dist_coast_km,Distance to coast (km),S5,float64,0
+elev_mean,"Mean elevation (m, SRTM)",S5,float64,0
+slope_mean,"Mean slope (degrees, SRTM)",S5,float64,0
+area_km2,Division area (km²),S5,float64,0
+cs_ok,1 = within brightness common support (02c Step 9),S5,int64,0
+pscore,Propensity score from 02c Step 10 model,S5,float64,0
+light_post_for_2011,1 = 2011 cohort (its 2012–14 light is post-opening),S5,int64,0
+win_main,1 = main window 2012–2024,S6,int64,0
+win_ext,1 = external window 2012–2021,S6,int64,0
+win_eog,"1 = EOG window 2013–2021, frame only",S6,int64,0
+s_internal,"Sample: main estimate, Pool A, 2012–2024, outcome ihs_bm",S6,int64,0
+s_poolB,"Sample: Pool A + B, 2012–2021, outcome ihs_bm_nat",S6,int64,0
+s_poolB_E04,"Sample: Pool A + B + E04 (pre-2022), outcome ihs_bm_nat",S6,int64,0
+s_poolC,"Sample: Pool A + C main, 2012–2021, outcome ihs_bm_nat",S6,int64,0
+s_poolC17,"Sample: Pool A + C-17, 2012–2021, outcome ihs_bm_nat",S6,int64,0
+s_poolC15km,"Sample: Pool A + C-15 km, 2012–2021, outcome ihs_bm_nat",S6,int64,0
+s_align,"Sample: Pool A + alignment-only (use cohort_align), 2012–2024, outcome ihs_bm",S6,int64,0
+s_eog,"Sample: Pool A, 2013–2021, outcome ihs_eog_v21",S6,int64,0
